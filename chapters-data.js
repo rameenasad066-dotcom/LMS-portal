@@ -14,24 +14,38 @@
 
 import { supabase } from "./supabase-config.js";
 
+// The teacher page has three modules (Upload Notes, Video Lectures, Manage
+// Content) that each reload this one shared array, often at the same moment
+// (page load + the default-cohort pill click). Replies can arrive out of
+// order, so only the most recent request may write CHAPTERS, and every caller
+// waits until that latest one has landed. Before this, a slow reply for the
+// previous cohort could overwrite the current one, and the topic dropdowns
+// showed the other cohort's topics.
+let loadSeq = 0;
+let latestLoad = null;
+
 export async function loadChapters(cohortId) {
-  let query = supabase.from("chapters").select("*").order("sort_order", { ascending: true });
-  if (cohortId) query = query.eq("cohort_id", cohortId);
-
-  const { data, error } = await query;
-
-  if (error) {
-    CHAPTERS = [];
-    return;
+  const mine = ++loadSeq;
+  const load = (async () => {
+    let query = supabase.from("chapters").select("*").order("sort_order", { ascending: true });
+    if (cohortId) query = query.eq("cohort_id", cohortId);
+    const { data, error } = await query;
+    if (mine !== loadSeq) return;
+    CHAPTERS = error ? [] : data.map((c) => ({
+      id: c.id,
+      subject: c.subject,
+      cohortId: c.cohort_id,
+      parentId: c.parent_id,
+      title: c.title,
+    }));
+  })();
+  latestLoad = load;
+  let waited = load;
+  await waited;
+  while (latestLoad !== waited) {
+    waited = latestLoad;
+    await waited;
   }
-
-  CHAPTERS = data.map((c) => ({
-    id: c.id,
-    subject: c.subject,
-    cohortId: c.cohort_id,
-    parentId: c.parent_id,
-    title: c.title,
-  }));
 }
 
 export function topLevelChapters(subjectId) {

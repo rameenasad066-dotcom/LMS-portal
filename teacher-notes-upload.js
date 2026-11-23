@@ -70,7 +70,7 @@ function populateEditSubChapterDropdown() {
 
 function chapterLabel(chapterId) {
   const c = CHAPTERS.find((x) => x.id === chapterId);
-  return c ? c.title : chapterId;
+  return c ? c.title : "Topic loading…";
 }
 
 /* Given a chapter/sub-chapter id, selects the right subject/chapter/
