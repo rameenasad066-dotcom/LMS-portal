@@ -212,7 +212,7 @@ function render(report) {
   const trend = trendFromPrevious(items);
   // All-time equal-thirds average (the Scoreboard's own is month-scoped).
   const avgPct = equalThirdsAvg(items);
-  const band = letterGrade(latest.pct);
+  const band = letterGrade(avgPct);
 
   $("srLatestPct").textContent = `${latest.pct}%`;
   $("srLatestTrend").textContent = trend ? `${trend.deltaText} · ${trend.label}` : "First graded item";

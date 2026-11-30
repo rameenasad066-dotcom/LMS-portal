@@ -13,7 +13,7 @@
    (tagged "Both courses"), matching the scoreboard. */
 
 import { supabase, COURSES, coursesForSubjects, coursesForItem } from "./supabase-config.js";
-import { byChronology, trendFromPrevious, attendanceSummary } from "./progress-utils.js";
+import { byChronology, trendFromPrevious, equalThirdsAvg, attendanceSummary } from "./progress-utils.js";
 
 function letterGrade(pct) {
   if (pct >= 90) return { label: "A*", cls: "" };
@@ -112,6 +112,7 @@ export async function renderStudentGrades() {
     courses: coursesForItem(m.assignments.subjects),
     status: "graded",
     pct: Math.round((m.marks / m.assignments.max_marks) * 100),
+    type: m.assignments.type,
     marksVal: m.marks,
     maxMarks: m.assignments.max_marks,
     feedback: m.feedback,
@@ -182,9 +183,12 @@ function renderGradesForCourse() {
   const allRows = [...gradedRows, ...pendingRows].sort((a, b) => byChronology(b, a));
   const chronological = gradedRows.slice().sort(byChronology);
 
-  const latest = chronological[chronological.length - 1];
-  set("sGradeLatest", latest ? letterGrade(latest.pct).label : "—");
-  set("sGradeLatestSub", latest ? `${latest.title} · due ${fmtDue(latest.dueDate)}` : `No ${courseName} grades yet`);
+  // Predicted from ALL graded work, not the latest item, so one bad test
+  // doesn't drag the grade down (her request, 2026-11-30). Same equal-thirds
+  // average as the Scoreboard and the teacher's Student Report.
+  const avg = equalThirdsAvg(gradedRows);
+  set("sGradeLatest", avg === null ? "—" : letterGrade(avg).label);
+  set("sGradeLatestSub", avg === null ? `No ${courseName} grades yet` : `Average ${avg}% across ${gradedRows.length} graded item${gradedRows.length === 1 ? "" : "s"}`);
   set("sGradeTaken", String(allRows.length));
   set("sGradeTakenSub", `${pendingRows.length} pending review`);
 
