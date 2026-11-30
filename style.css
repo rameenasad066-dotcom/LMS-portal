@@ -5741,6 +5741,12 @@ body.win-open { overflow: hidden; }
   text-shadow: 0 4px 18px rgba(246, 196, 83, 0.55);
 }
 
+/* A prize named in words ("Doomsday tickets") is longer than "Rs 3,000". */
+.win-prize b.words {
+  font-size: clamp(30px, 8vw, 48px);
+  overflow-wrap: anywhere;
+}
+
 @keyframes win-float {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-8px); }

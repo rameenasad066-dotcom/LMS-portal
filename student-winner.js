@@ -37,7 +37,7 @@ export async function initWinner() {
   if (!STUDENT.id) return;
   const { data, error } = await supabase
     .from("winners")
-    .select("id, month_label, prize_amount")
+    .select("*")
     .eq("student_id", STUDENT.id)
     .is("seen_at", null)
     .order("created_at", { ascending: false })
@@ -74,8 +74,8 @@ function show(win) {
       <h1 class="win-title" id="winTitle">Congratulations,<span class="win-name"></span></h1>
       <p class="win-sub"></p>
       <div class="win-prize" role="group" aria-label="Your prize">
-        <small>You have won a cash prize of</small>
-        <b>Rs <span class="win-amt"></span></b>
+        <small></small>
+        <b></b>
       </div>
       <p class="win-note"><strong>Miss Rameen will reach out to you soon.</strong><br>Keep up the amazing work!</p>
       <div class="win-actions">
@@ -91,8 +91,22 @@ function show(win) {
   const strong = document.createElement("strong");
   strong.textContent = win.month_label;
   sub.append(strong, ".");
-  const amt = el.querySelector(".win-amt");
-  amt.textContent = fmt(win.prize_amount);
+  // A prize is either cash (prize_amount, counted up) or named in words
+  // (prize_text, e.g. "Doomsday tickets"), see winners-prize-text.sql.
+  const isCash = !win.prize_text && win.prize_amount > 0;
+  el.querySelector(".win-prize small").textContent = isCash ? "You have won a cash prize of" : "You have won";
+  const prizeEl = el.querySelector(".win-prize b");
+  let amt = null;
+  if (isCash) {
+    prizeEl.append("Rs ");
+    amt = document.createElement("span");
+    amt.className = "win-amt";
+    amt.textContent = fmt(win.prize_amount);
+    prizeEl.append(amt);
+  } else {
+    prizeEl.textContent = win.prize_text;
+    prizeEl.classList.add("words");
+  }
 
   document.body.appendChild(el);
   document.body.classList.add("win-open");
@@ -136,6 +150,7 @@ function show(win) {
   function start() { if (!running && !closed) { running = true; requestAnimationFrame(frame); } }
 
   function countUp() {
+    if (!amt) return;
     const t0 = performance.now() + 1100, dur = 1900;
     amt.textContent = "0";
     (function tick(now) {
