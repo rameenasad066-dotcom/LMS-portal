@@ -18,6 +18,7 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.117.2";
 
 const ALLOWED_ORIGINS = [
+  "https://lms.rameenasad.com",
   "https://studywithrameen-lms.netlify.app",
   "http://localhost:5501",
 ];

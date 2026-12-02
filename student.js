@@ -49,6 +49,8 @@ function showView() {
     if (here) setGroupOpen(g, true);
   });
   $('viewTitle').textContent = VIEW_TITLES[view];
+  // The dashboard has its own greeting header instead of the page title.
+  document.body.dataset.view = view;
 }
 
 function setGroupOpen(group, open) {
@@ -85,6 +87,18 @@ function renderDate() {
     weekday: 'long', day: 'numeric', month: 'long', year: 'numeric',
   });
   $('todaySub').textContent = `${dateStr} · ${STUDENT.cohortName} cohort`;
+  const dbDate = $('dbDate');
+  if (dbDate) dbDate.textContent = STUDENT.cohortName ? `${dateStr} · ${STUDENT.cohortName} cohort` : dateStr;
+  renderGreeting();
+}
+
+function renderGreeting() {
+  const el = $('dbGreeting');
+  if (!el) return;
+  const h = new Date().getHours();
+  const part = h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening';
+  const first = (STUDENT.name || '').trim().split(/\s+/)[0];
+  el.textContent = first ? `${part}, ${first}` : part;
 }
 
 /* Called by auth-guard.js once the signed-in student's real profile has
@@ -108,6 +122,16 @@ function applyIdentity() {
 function renderDashboard() {
   renderRings();
   renderFactBanner();
+  renderLectureStat();
+}
+
+function renderLectureStat() {
+  const el = $('dbLectures');
+  if (!el) return;
+  const totals = enrolledSubjects().map(s => subjectProgress(s.id));
+  const total = totals.reduce((n, p) => n + p.total, 0);
+  const done = totals.reduce((n, p) => n + p.done, 0);
+  el.innerHTML = total ? `<b>${done}<small>/${total}</small></b>` : '<b>—</b>';
 }
 
 function renderRings() {

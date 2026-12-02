@@ -1,5 +1,4 @@
-/* Real scoreboard (dashboard mini-podium + full Scoreboard page,
-   student.html) — Phase 2 of the progress system. Calls the same
+/* Real scoreboard (full Scoreboard page, student.html) — Phase 2 of the progress system. Calls the same
    get_scoreboard() Postgres function the teacher side uses — raw marks/
    percentages never leave it, only names + ranks. Exported rather than
    self-running because it needs STUDENT.cohortId — auth-guard.js calls
@@ -16,13 +15,11 @@
    raw mark, never printed as a number), ▲/▼/– from `prevRank`. Rows are
    NOT clickable here — the click-to-expand marks/attendance detail is
    teacher-only, on the teacher-scoreboard.js side of this same feature.
-   The Dashboard's small mini-podium widget is untouched — it still reads
-   `data.top3` via the pre-existing podiumRowHTML().
 
    Per-course boards (2026-10-07) — Pakistan Studies and Islamiyat are
    ranked separately. A student sees a board for each course they take;
-   tabs (on the page AND the dashboard widget, kept in step) only appear
-   when that's both. */
+   tabs only appear when that's both. The dashboard's rank card
+   (student-dashboard.js) asks get_scoreboard() for each course itself. */
 
 import { supabase, COURSES, coursesForSubjects } from "./supabase-config.js";
 
@@ -45,24 +42,6 @@ function renderCourseTabs(courses) {
       <button type="button" class="course-tab${c.id === selectedCourse ? " active" : ""}" role="tab"
         aria-selected="${c.id === selectedCourse}" data-s-course-tab="${c.id}">${c.name}</button>`).join("");
   });
-}
-
-function podiumColHTML(p, cls, place, myId) {
-  return `
-  <div class="podium-col ${cls}">
-    <span class="avatar-initials sm">${esc(p.initials)}</span>
-    <span class="podium-name">${esc(p.name)}${p.id === myId ? '<span class="you-tag">YOU</span>' : ""}</span>
-    <div class="podium-bar">${place}</div>
-  </div>`;
-}
-
-function podiumRowHTML(top3, myId) {
-  const [p1, p2, p3] = top3;
-  return [
-    p2 ? podiumColHTML(p2, "second", 2, myId) : "",
-    p1 ? podiumColHTML(p1, "first", 1, myId) : "",
-    p3 ? podiumColHTML(p3, "third", 3, myId) : "",
-  ].join("");
 }
 
 function monthLabel(iso) {
@@ -126,10 +105,6 @@ export async function renderStudentScoreboard() {
   if (seq !== renderSeq) return;
   const myId = STUDENT.id || null;
   const isCurrent = !selectedMonth;
-
-  const mini = document.querySelector('[data-list="mini-podium"]');
-  const has3 = !error && data && data.top3 && data.top3.length > 0;
-  if (mini) mini.innerHTML = has3 ? podiumRowHTML(data.top3, myId) : `<p class="empty-note">No ${esc(courseName)} scoreboard yet this month.</p>`;
 
   const hint = $("sScoreboardHint");
   if (hint) hint.textContent = `${courseName} · ${isCurrent ? "computed live from marked work this month" : "a past month — no longer changes"}`;

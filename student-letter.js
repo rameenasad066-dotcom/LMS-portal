@@ -1,5 +1,5 @@
 /* Sunday Letter (student.html) — the teacher's weekly letter to the cohort.
-   The newest letter shows as a blush-pink banner at the top of the dashboard;
+   The newest letter shows as a blush-pink card on the dashboard;
    when it's new to this student a small pop-up slides down once (any page).
    Opening it shows the full letter, with earlier letters listed underneath.
    Seen/opened state lives in letter_views (supabase/migrations/
@@ -30,15 +30,12 @@ function renderBanner() {
   el.hidden = !l;
   if (!l) return;
   const unopened = !(views.get(l.id) || {}).opened_at;
+  el.className = "db-tile letter";
   el.innerHTML = `
-    <div class="lt-banner">
-      <span class="lt-seal" aria-hidden="true">R</span>
-      <div class="lt-banner-text">
-        <span class="lt-kicker">${unopened ? '<span class="lt-new">New</span>' : ""}Sunday Letter · ${fmtShort(l.created_at)}</span>
-        <h2>${escapeHTML(l.title)}</h2>
-      </div>
-      <button type="button" class="btn btn-primary lt-read" data-letter-open="${l.id}">Read it</button>
-    </div>`;
+    <span class="lt-kicker">${unopened ? '<span class="lt-new">New</span>' : ""}Sunday Letter · ${fmtShort(l.created_at)}</span>
+    <h3>${escapeHTML(l.title)}</h3>
+    <p>A short letter from Miss Rameen</p>
+    <button type="button" class="btn btn-primary lt-read" data-letter-open="${l.id}">Read it</button>`;
 }
 
 function record(letterId, opened) {

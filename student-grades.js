@@ -93,6 +93,7 @@ export async function renderStudentGrades() {
     set("sGradeLatest", "—");
     set("sGradeLatestSub", "Couldn't load grades");
     body.innerHTML = `<tr><td colspan="5">Couldn't load your grades right now.</td></tr>`;
+    document.dispatchEvent(new CustomEvent("swr:grades"));
     return;
   }
 
@@ -145,6 +146,25 @@ export async function renderStudentGrades() {
 
   gradeData = { gradedRows, pendingRows, courses, attendance: attErr ? null : (attendance || []).filter((a) => a.cohort_id === STUDENT.cohortId) };
   renderGradesForCourse();
+  document.dispatchEvent(new CustomEvent("swr:grades"));
+}
+
+// Predicted grade + attendance for each course the student takes, for the
+// dashboard's stat cards. Same maths as the My Grades page; null until the
+// grades have loaded (or if they couldn't).
+export function gradeSummaries() {
+  if (!gradeData) return null;
+  const enrolled = coursesForSubjects(STUDENT.subjects);
+  return COURSES.filter((c) => enrolled.includes(c.id)).map((c) => {
+    const avg = equalThirdsAvg(gradeData.gradedRows.filter((r) => r.courses.includes(c.id)));
+    const att = gradeData.attendance ? attendanceSummary(gradeData.attendance, [c.id]) : null;
+    return {
+      id: c.id,
+      name: c.name,
+      grade: avg === null ? null : letterGrade(avg).label,
+      attendance: att && att.counted ? att.pct : null,
+    };
+  });
 }
 
 function renderGradesForCourse() {

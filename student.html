@@ -172,31 +172,55 @@
       <!-- ================= VIEW: DASHBOARD ================= -->
       <section class="view" data-view="dashboard">
 
-        <div id="letterBanner" hidden></div>
-
-        <div class="welcome-banner">
-          <div>
-            <span class="fact-tag" id="dashFactTag"></span>
-            <h2 id="dashFactText"></h2>
+        <div class="db-hero">
+          <div class="db-hello">
+            <h2 id="dbGreeting">Welcome back</h2>
+            <p id="dbDate"></p>
+          </div>
+          <div class="db-fact">
+            <span class="db-fact-tag" id="dashFactTag"></span>
+            <p id="dashFactText"></p>
           </div>
         </div>
 
-        <div class="panel">
-          <div class="panel-head">
-            <h2>Syllabus Tracker</h2>
-            <span class="panel-hint">Completion per subject, based on lectures you've watched</span>
+        <div class="db-stats">
+          <a class="db-stat" href="#scoreboard">
+            <span class="db-stat-ic red" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z"/></svg></span>
+            <div class="db-stat-val" id="dbRank"><b>—</b></div>
+            <span class="db-stat-label">Rank this month</span>
+          </a>
+          <a class="db-stat" href="#grades">
+            <span class="db-stat-ic green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 18.49l6-6.01 4 4L22 6.92l-1.41-1.41-7.09 7.97-4-4L2 16.99z"/></svg></span>
+            <div class="db-stat-val" id="dbGrade"><b>—</b></div>
+            <span class="db-stat-label">Predicted grade</span>
+          </a>
+          <a class="db-stat" href="#grades">
+            <span class="db-stat-ic neutral" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11zM7 11h5v5H7z"/></svg></span>
+            <div class="db-stat-val" id="dbAttendance"><b>—</b></div>
+            <span class="db-stat-label">Attendance</span>
+          </a>
+          <a class="db-stat" href="#vault">
+            <span class="db-stat-ic green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg></span>
+            <div class="db-stat-val" id="dbLectures"><b>—</b></div>
+            <span class="db-stat-label">Lectures watched</span>
+          </a>
+        </div>
+
+        <div class="db-tiles">
+          <div id="letterBanner" hidden></div>
+          <div class="db-tile" id="dbTest">
+            <span class="db-kick">Weekly Test</span>
+            <h3>This week's test is on Saturday</h3>
           </div>
-          <div class="ring-grid" data-list="rings"></div>
         </div>
 
         <div class="two-col">
           <div class="panel">
             <div class="panel-head">
-              <h2>Leaderboard</h2>
-              <a class="jump" href="#scoreboard">Full scoreboard →</a>
+              <h2>Syllabus Tracker</h2>
+              <span class="panel-hint">Based on lectures you've watched</span>
             </div>
-            <div class="course-tabs" data-course-tabs role="tablist" aria-label="Course" hidden></div>
-            <div class="podium mini" data-list="mini-podium"></div>
+            <div class="ring-grid" data-list="rings"></div>
           </div>
 
           <div class="panel">

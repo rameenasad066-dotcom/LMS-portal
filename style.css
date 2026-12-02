@@ -1807,102 +1807,6 @@ button, input, select {
 }
 
 /* ==========================================================================
-   Scoreboard podium
-   ========================================================================== */
-
-.podium {
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  gap: 16px;
-  padding: 14px 0 4px;
-}
-
-.podium-col {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 7px;
-  width: 130px;
-}
-
-.podium-name {
-  font-size: 13px;
-  font-weight: 600;
-  text-align: center;
-}
-
-.podium-bar {
-  position: relative;
-  overflow: hidden;
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 10px 10px 0 0;
-  font-family: 'Poppins', sans-serif;
-  font-size: 20px;
-  font-weight: 700;
-  background: var(--green-light);
-  color: var(--ink-green);
-  animation: podium-rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) backwards;
-}
-
-.podium-col.first .podium-bar {
-  height: 118px;
-  background: var(--green);
-  color: #fff;
-  animation-delay: 0.5s;
-}
-
-.podium-col.second .podium-bar {
-  height: 86px;
-  animation-delay: 0.28s;
-}
-
-.podium-col.third .podium-bar {
-  height: 64px;
-  animation-delay: 0.1s;
-}
-
-.podium-col .avatar-initials,
-.podium-col .podium-name {
-  animation: pop-in 0.45s ease backwards;
-}
-
-.podium-col.third .avatar-initials,
-.podium-col.third .podium-name {
-  animation-delay: 0.3s;
-}
-
-.podium-col.second .avatar-initials,
-.podium-col.second .podium-name {
-  animation-delay: 0.5s;
-}
-
-.podium-col.first .avatar-initials,
-.podium-col.first .podium-name {
-  animation-delay: 0.72s;
-}
-
-.podium-col.first .podium-bar::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.45) 50%, transparent 65%);
-  transform: translateX(-120%);
-  animation: podium-shine 0.9s ease 1.25s forwards;
-}
-
-@keyframes podium-rise {
-  from { height: 0; }
-}
-
-@keyframes podium-shine {
-  to { transform: translateX(120%); }
-}
-
-/* ==========================================================================
    Scoreboard — bar leaderboard (restyled 2026-10-16)
    Was a one-off poster look (cream, 6px black frame, hard shadow, Anton);
    now built from the portal's own tokens so it matches every other page and
@@ -2817,39 +2721,150 @@ html:not(.identity-cached) body.auth-checking[data-portal="student"] #cohortPill
 }
 
 /* ==========================================================================
-   Student portal — welcome banner
+   Student dashboard (redesigned 2026-12-02): red greeting header with the
+   fact of the day, stat cards, then the Sunday Letter + Weekly Test cards.
    ========================================================================== */
 
-.welcome-banner {
+body[data-view="dashboard"] .page-head { display: none; }
+
+/* Dark mode's --red/--red-deep are lighter (made for red text on dark), so
+   the header uses fixed deeper reds there to keep white text readable. */
+:root[data-theme="dark"] .db-hero { background: linear-gradient(130deg, #B4222E 0%, #8A1A25 100%); }
+
+.db-hero {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  background: linear-gradient(120deg, var(--red) 0%, var(--red-deep) 100%);
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 26px 28px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  background: linear-gradient(130deg, var(--red) 0%, var(--red-deep) 100%);
   color: #fff;
-  border-radius: var(--radius-lg);
-  padding: 22px 24px;
-  margin-bottom: 22px;
 }
-
-.welcome-banner h2 {
-  color: #fff;
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 1.45;
+.db-hello { flex: 0 1 auto; }
+.db-hello h2 { color: #fff; font-size: 26px; line-height: 1.2; }
+.db-hello p { color: #fff; margin-top: 4px; font-size: 14.5px; }
+.db-fact {
+  flex: 1 1 340px;
+  min-width: 0;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.22);
 }
-
-.fact-tag {
-  display: inline-block;
-  font-size: 10.5px;
+.db-fact-tag {
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.6px;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #fff;
-  background: rgba(255, 255, 255, 0.22);
-  border-radius: 5px;
-  padding: 3px 8px;
-  margin-bottom: 8px;
+}
+.db-fact p { color: #fff; font-weight: 600; font-size: 15px; line-height: 1.45; margin-top: 4px; }
+
+.db-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.db-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 18px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--gray-light);
+  box-shadow: var(--shadow-card);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.db-stat:hover { border-color: var(--red-blush-line); transform: translateY(-2px); }
+.db-stat:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.db-stat-ic {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 10px;
+}
+.db-stat-ic svg { width: 20px; height: 20px; fill: currentColor; }
+.db-stat-ic.red { background: var(--red-blush); color: var(--ink-red); }
+.db-stat-ic.green { background: var(--green-light); color: var(--ink-green); }
+.db-stat-ic.neutral { background: var(--surface-2); color: var(--gray); }
+.db-stat-val { display: flex; gap: 18px; align-items: flex-end; min-height: 34px; }
+.db-stat-val b { font: 800 28px/1.1 'Poppins', sans-serif; color: var(--ink); }
+.db-stat-val b small { font-size: 16px; font-weight: 700; color: var(--gray); }
+.db-pair { display: flex; flex-direction: column; }
+.db-pair b { font-size: 24px; }
+.db-pair small { font-size: 11.5px; font-weight: 600; color: var(--gray); }
+.db-stat-label { font-size: 13px; color: var(--gray); margin-top: 2px; }
+
+.db-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.db-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+  padding: 18px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--gray-light);
+}
+.db-tile[hidden] { display: none; }
+.db-tile h3 { font-size: 17px; line-height: 1.3; color: var(--ink); }
+.db-tile p { font-size: 14px; color: var(--gray); }
+.db-tile > .btn { margin-top: auto; }
+.db-tile.letter { background: var(--red-blush); border-color: var(--red-blush-line); }
+.db-tile.letter p { color: var(--ink); }
+.db-tile.today { border: 2px solid var(--red); background: var(--red-blush-soft); }
+.db-kick {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+.db-kick.red { color: var(--ink-red); }
+.db-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.db-pill.red { background: var(--red); color: #fff; }
+.db-pill.green { background: var(--green-light); color: var(--ink-green); }
+.db-pill.neutral { background: var(--surface-2); color: var(--gray); }
+.db-pill.amber { background: #FFF3D6; color: #7A4E00; }
+:root[data-theme="dark"] .db-pill.amber { background: var(--warning-bg); color: var(--warning); }
+.db-test-list { list-style: none; width: 100%; display: flex; flex-direction: column; gap: 8px; margin: 4px 0 6px; }
+.db-test-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 10px; align-items: center; font-size: 14px; }
+.db-test-list strong { color: var(--ink); }
+.db-tile p.db-open-now { font-weight: 600; color: var(--ink); margin-top: 4px; }
+
+@media (max-width: 1100px) {
+  .db-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .db-hero { padding: 20px; gap: 16px; }
+  .db-hello h2 { font-size: 22px; }
+  .db-stats { gap: 12px; }
+  .db-stat { padding: 14px; }
+  .db-stat-val { gap: 12px; }
+  .db-stat-val b { font-size: 24px; }
+  .db-pair b { font-size: 20px; }
+  .db-tile > .btn { width: 100%; }
 }
 
 /* ==========================================================================
@@ -3507,7 +3522,7 @@ html:not(.identity-cached) body.auth-checking[data-portal="student"] #cohortPill
 }
 
 /* ==========================================================================
-   Student portal — dashboard widgets (rings, mini podium, announcements)
+   Student portal — dashboard widgets (rings, announcements)
    ========================================================================== */
 
 .ring-grid {
@@ -3597,31 +3612,6 @@ html:not(.identity-cached) body.auth-checking[data-portal="student"] #cohortPill
 
 .ring-card.complete .ring-sub {
   font-weight: 700;
-}
-
-.podium.mini {
-  gap: 12px;
-  padding: 10px 0 2px;
-}
-
-.podium.mini .podium-col {
-  width: 92px;
-}
-
-.podium.mini .podium-bar {
-  font-size: 16px;
-}
-
-.podium.mini .podium-col.first .podium-bar {
-  height: 84px;
-}
-
-.podium.mini .podium-col.second .podium-bar {
-  height: 60px;
-}
-
-.podium.mini .podium-col.third .podium-bar {
-  height: 44px;
 }
 
 .ann-list {
@@ -5248,19 +5238,6 @@ body.xs-reading { overflow: hidden; }
 }
 .lt-seal.small { width: 36px; height: 36px; font-size: 11px; }
 
-.lt-banner {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin-bottom: 18px;
-  padding: 18px 20px;
-  border: 1px solid var(--red-blush-line);
-  border-radius: 16px;
-  background: var(--red-blush);
-}
-
-.lt-banner-text { flex: 1; min-width: 0; }
-
 .lt-kicker {
   display: flex;
   align-items: center;
@@ -5277,19 +5254,6 @@ body.xs-reading { overflow: hidden; }
   background: var(--red);
   color: #fff;
   letter-spacing: 0.06em;
-}
-
-.lt-banner h2 {
-  margin: 4px 0 2px;
-  font: 700 19px 'Poppins', sans-serif;
-  color: var(--ink);
-}
-
-.lt-banner p {
-  margin: 0;
-  font-size: 14.5px;
-  line-height: 1.5;
-  color: var(--ink);
 }
 
 .lt-read { flex: none; min-height: 44px; }
@@ -5448,8 +5412,6 @@ body.lt-lock { overflow: hidden; }
 }
 
 @media (max-width: 640px) {
-  .lt-banner { flex-wrap: wrap; padding: 16px; }
-  .lt-banner .lt-read { width: 100%; }
   .lt-popup { top: 68px; }
   .lt-reader { padding: 16px 10px; }
   .lt-paper { padding: 36px 20px 24px; }
@@ -6686,10 +6648,6 @@ body.win-open { overflow: hidden; }
   .lecture-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  .welcome-banner {
-    flex-direction: column;
-    align-items: flex-start;
-  }
   .subject-grid {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -6953,21 +6911,6 @@ body.win-open { overflow: hidden; }
   .notice-form {
     flex-direction: column;
     align-items: stretch;
-  }
-
-  /* Podium columns are a fixed 130px each on desktop (~390px) — let them
-     share the row instead of forcing horizontal overflow. */
-  .podium {
-    gap: 8px;
-  }
-  .podium-col {
-    width: auto;
-    flex: 1 1 0;
-    min-width: 0;
-  }
-  .podium-name {
-    font-size: 12px;
-    overflow-wrap: anywhere;
   }
 
   /* Detail toolbars (weekly test / assignment marking): flex-wrap alone
@@ -7470,7 +7413,8 @@ body,
 .note-card,
 .asg-card,
 .lecture-card,
-.welcome-banner {
+.db-stat,
+.db-tile {
   transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
 }
 
@@ -7890,20 +7834,10 @@ body,
   background: var(--bg-hover);
 }
 
-/* The first-place shine sweep is a white 45% streak — far too bright on dark. */
-:root[data-theme="dark"] .podium-col.first .podium-bar::after {
-  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.16) 50%, transparent 65%);
-}
-
 /* Decorative tints that were hardcoded light — restated for dark so they
    don't glow. */
 :root[data-theme="dark"] .gateway-body {
   background: linear-gradient(165deg, #241216, var(--bg) 55%);
-}
-
-:root[data-theme="dark"] .welcome-banner {
-  background: linear-gradient(120deg, #5C2230 0%, #3B1F29 100%);
-  box-shadow: inset 0 0 0 1px var(--red-blush-line);
 }
 
 :root[data-theme="dark"] .lec-thumb {
