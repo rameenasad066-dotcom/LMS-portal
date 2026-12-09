@@ -19,6 +19,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, c => (
 
 const VIEW_TITLES = {
   dashboard:  'Dashboard',
+  hadith:     'Hadith of the Week',
   vault:      'Lecture Vault',
   notes:      'Notes',
   syllabus:   'My Syllabus',

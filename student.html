@@ -68,6 +68,11 @@
           <svg viewBox="0 0 24 24"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
           <span>Dashboard</span>
         </a>
+        <a href="#hadith" class="snav-item" data-view="hadith" hidden>
+          <svg viewBox="0 0 24 24"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 4h2v5l-1-.75L9 9V4zm9 16H6V4h1v9l3-2.25L13 13V4h5v16z"/></svg>
+          <span>Hadith of the Week</span>
+          <span class="snav-new" hidden>New</span>
+        </a>
         <div class="snav-group" data-group="resources">
           <button type="button" class="snav-group-h" aria-expanded="false" aria-controls="snavGroup-resources">
             <svg viewBox="0 0 24 24"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>
@@ -199,7 +204,12 @@
             <div class="db-stat-val" id="dbAttendance"><b>—</b></div>
             <span class="db-stat-label">Attendance</span>
           </a>
-          <a class="db-stat" href="#vault">
+          <a class="db-stat" href="#hadith" id="dbHadithStat" hidden>
+            <span class="db-stat-ic green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 4h2v5l-1-.75L9 9V4zm9 16H6V4h1v9l3-2.25L13 13V4h5v16z"/></svg></span>
+            <div class="db-stat-val" id="dbHadithCount"><b>—</b></div>
+            <span class="db-stat-label">Ahadith learned</span>
+          </a>
+          <a class="db-stat" href="#vault" id="dbLecturesStat">
             <span class="db-stat-ic green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg></span>
             <div class="db-stat-val" id="dbLectures"><b>—</b></div>
             <span class="db-stat-label">Lectures watched</span>
@@ -208,6 +218,7 @@
 
         <div class="db-tiles">
           <div id="letterBanner" hidden></div>
+          <div class="db-tile hadith" id="dbHadith" hidden></div>
           <div class="db-tile" id="dbTest">
             <span class="db-kick">Weekly Test</span>
             <h3>This week's test is on Saturday</h3>
@@ -232,6 +243,13 @@
           </div>
         </div>
 
+      </section>
+
+      <!-- ================= VIEW: HADITH OF THE WEEK ================= -->
+      <section class="view" data-view="hadith" hidden>
+        <div class="panel">
+          <div id="hadithArea"><p class="empty-note">Loading…</p></div>
+        </div>
       </section>
 
       <!-- ================= VIEW: LECTURE VAULT ================= -->

@@ -1,0 +1,2288 @@
+[
+ {
+  "num": 1,
+  "title": "Religion is Sincerity",
+  "text": "Religion is sincerity. We said: To whom? The prophet said: To Allah, his Book, his Messenger, the leaders of the Muslims and to their common people.",
+  "keys": [
+   [
+    "religion"
+   ],
+   [
+    "sincerity",
+    "sincere"
+   ],
+   [
+    "allah",
+    "god"
+   ],
+   [
+    "book",
+    "quran",
+    "qur'an",
+    "koran"
+   ],
+   [
+    "messenger",
+    "prophet"
+   ],
+   [
+    "leaders",
+    "leader",
+    "rulers"
+   ],
+   [
+    "people",
+    "public",
+    "common"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "🤍",
+    "title": "Loyal to God, the Qur'an and the Prophet",
+    "full": "Muslims must follow the teachings of Islam. The true Muslims are loyal to God, the Qur'an and the Holy Prophet (PBUH)."
+   },
+   {
+    "icon": "🕌",
+    "title": "Sincerely follow the Five Pillars",
+    "full": "Muslims must be loyal to the basic teachings of Islam and sincerely follow the Five Pillars."
+   },
+   {
+    "icon": "🤝",
+    "title": "Care for people, obey leaders",
+    "full": "They are not only sensitive to the needs of other people but obey their leaders as loyal members of the community."
+   },
+   {
+    "icon": "📖",
+    "title": "The Qur'an: obey those in authority",
+    "full": "The Holy Quran says: \"O you who believe, obey Allah, and obey the messenger and those charged with authority among you...\" This means that obedience to Allah, the Holy Prophet (PBUH) and the pious rulers is imperative."
+   }
+  ],
+  "act": [
+   {
+    "icon": "✅",
+    "title": "Be obedient to Islam",
+    "full": "Muslims can put the teachings of this Hadith into action by being obedient to Islam."
+   },
+   {
+    "icon": "🌙",
+    "title": "Pray regularly, fast in Ramadan",
+    "full": "They should try to obey the Holy Qur'an and the Holy Prophet (PBUH) in their daily lives. Muslims should base their personal lives on the teachings of Islam e.g. they should offer regular prayers and should fast in Ramadan."
+   },
+   {
+    "icon": "✉️",
+    "title": "Respect leaders, like the Prophet's letters",
+    "full": "They should also respect their leaders as the Holy Prophet (PBUH) showed respect for the leaders of his time when he wrote to bring them to Islam. Even though he did not accept their way, he wrote kindly to ask them to become Muslims."
+   },
+   {
+    "icon": "🏠",
+    "title": "Neighbours, guests, even strangers",
+    "full": "They should sincerely act to maintain the good of society e.g. they should take care of their neighbours, guests and even strangers."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "True Muslims are {loyal} to God, the Qur'an and the Holy Prophet.",
+    "gap": "loyal",
+    "answers": [
+     "loyal"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "They sincerely follow the Five {pillars}.",
+    "gap": "pillars",
+    "answers": [
+     "pillars",
+     "pillar"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "They obey their {leaders} as loyal members of the community.",
+    "gap": "leaders",
+    "answers": [
+     "leaders",
+     "leader",
+     "rulers"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Offer regular {prayers} and fast in Ramadan.",
+    "gap": "prayers",
+    "answers": [
+     "prayers",
+     "prayer",
+     "namaz",
+     "salah",
+     "salat"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Take care of {neighbours}, guests and even strangers.",
+    "gap": "neighbours",
+    "answers": [
+     "neighbours",
+     "neighbors",
+     "neighbour",
+     "neighbor"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 2,
+  "title": "Brotherhood and Concern for Others",
+  "text": "None of you believes until he wants for his brother what he wants for himself.",
+  "keys": [
+   [
+    "believes",
+    "believe",
+    "believer",
+    "faith"
+   ],
+   [
+    "brother",
+    "brothers"
+   ],
+   [
+    "wants",
+    "want",
+    "wishes",
+    "wish",
+    "loves",
+    "love"
+   ],
+   [
+    "himself",
+    "yourself",
+    "self"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "💞",
+    "title": "Concern for others is part of faith",
+    "full": "Concern for the well-being of others is the basic teaching of this Hadith and is an important aspect of faith."
+   },
+   {
+    "icon": "🤲",
+    "title": "Belief is sincere only in action",
+    "full": "Care for others is a sign of sincere belief and that belief is only sincere when put into action."
+   },
+   {
+    "icon": "🕊️",
+    "title": "No true belief without mutual love",
+    "full": "A part of a Muslim's faith is to work for the good of others as the Holy Prophet (PBUH) has said: \"You cannot enter Paradise unless you are believers and you cannot be true believers unless there is mutual love between you.\""
+   },
+   {
+    "icon": "⚖️",
+    "title": "Understanding and respect: social justice",
+    "full": "This Hadith, therefore, teaches understanding and respect for others i.e. social justice."
+   }
+  ],
+  "act": [
+   {
+    "icon": "🙋",
+    "title": "Always respond to others' needs",
+    "full": "Muslims should always respond to the need of others. Care for others is a basic part of faith for which Muslims will be rewarded."
+   },
+   {
+    "icon": "🌊",
+    "title": "Help victims of floods and earthquakes",
+    "full": "By following this Hadith we should be sympathetic towards the less fortunate e.g. in case of any natural catastrophe like floods or earthquakes, we should understand the pain of victims and should help them in their rehabilitation."
+   },
+   {
+    "icon": "🤝",
+    "title": "The Ansar and Muhajirun example",
+    "full": "This will be in accordance with the Holy Prophet (PBUH)'s example when he created brotherhood between the Ansar of Medina and Muhajirun of Makka."
+   },
+   {
+    "icon": "🏘️",
+    "title": "A society free from greed",
+    "full": "Thus, it will create a harmonious and selfless society which will be free from greed and egoism."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "Concern for the {wellbeing} of others is the basic teaching of this Hadith.",
+    "gap": "wellbeing",
+    "answers": [
+     "well-being",
+     "wellbeing",
+     "welfare"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "Belief is only sincere when put into {action}.",
+    "gap": "action",
+    "answers": [
+     "action",
+     "practice"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Help victims of natural disasters like floods or {earthquakes}.",
+    "gap": "earthquakes",
+    "answers": [
+     "earthquakes",
+     "earthquake"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "The Prophet created brotherhood between the Ansar and the {muhajirun}.",
+    "gap": "muhajirun",
+    "answers": [
+     "muhajirun",
+     "muhajireen",
+     "muhajirin"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 3,
+  "title": "Speech, Neighbours and Guests",
+  "text": "Let him who believes in Allah and the Last Day either speak good or keep silent, and let him who believes in Allah and the Last Day be generous to his neighbour, and let him who believes in Allah and the Last Day be generous to his guest.",
+  "keys": [
+   [
+    "allah",
+    "god"
+   ],
+   [
+    "last",
+    "judgement",
+    "judgment"
+   ],
+   [
+    "speak",
+    "say",
+    "talk"
+   ],
+   [
+    "good",
+    "well",
+    "kind"
+   ],
+   [
+    "silent",
+    "silence",
+    "quiet"
+   ],
+   [
+    "generous",
+    "generosity",
+    "kind"
+   ],
+   [
+    "neighbour",
+    "neighbor",
+    "neighbours",
+    "neighbors"
+   ],
+   [
+    "guest",
+    "guests"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "⚖️",
+    "title": "Belief in Allah and the Last Day comes first",
+    "full": "Belief in Allah and the last day is the foremost requisite of being a Muslim. This Hadith highlights three important aspects of our lives."
+   },
+   {
+    "icon": "🗣️",
+    "title": "Speak wisely, truthfully, kindly",
+    "full": "First, to speak wisely, speak the truth, and speak kindly without taking sides. The Holy Prophet (PBUH) stressed upon it: \"A Muslim is he from whose tongue and hands Muslims are safe.\""
+   },
+   {
+    "icon": "🏡",
+    "title": "The rights of neighbours",
+    "full": "The second aspect is about living in a community and caring for one's neighbours. The Holy Prophet (PBUH) laid such a great emphasis on the rights of neighbours that the companions began to feel that the neighbours would also be made rightful heirs to the property of the deceased."
+   },
+   {
+    "icon": "🍽️",
+    "title": "Generosity to guests",
+    "full": "The third aspect is of generosity and hospitality towards guests. Hence this Hadith emphasizes the importance of the rights of others and our duties towards them."
+   }
+  ],
+  "act": [
+   {
+    "icon": "🧭",
+    "title": "Follow Allah's will, we are accountable",
+    "full": "Belief in Allah and the Last Day is an integral part of a Muslim's belief. All Muslims must follow Allah's will as they are all accountable to Him."
+   },
+   {
+    "icon": "🤐",
+    "title": "No abusive language or backbiting",
+    "full": "They must refrain from idle talk or such conversation which may offend others e.g. they should neither use abusive language nor indulge in backbiting etc."
+   },
+   {
+    "icon": "🔇",
+    "title": "No loud music that disturbs neighbours",
+    "full": "They should also be kind and considerate to their neighbours e.g. we should avoid playing loud music which may irritate our neighbours. Holy Prophet (PBUH) said: \"None of you truly believes until he wants for his brother what he wants for himself.\""
+   },
+   {
+    "icon": "☕",
+    "title": "Welcome guests wholeheartedly",
+    "full": "Similarly, guests should be welcomed wholeheartedly and served generously. Such acts will help to create a polite and civilized society."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "Speak wisely, speak the truth, and speak {kindly} without taking sides.",
+    "gap": "kindly",
+    "answers": [
+     "kindly",
+     "kind"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "The Prophet laid great emphasis on the rights of {neighbours}.",
+    "gap": "neighbours",
+    "answers": [
+     "neighbours",
+     "neighbors",
+     "neighbour",
+     "neighbor"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Never use abusive language or indulge in {backbiting}.",
+    "gap": "backbiting",
+    "answers": [
+     "backbiting",
+     "back-biting",
+     "gheebat",
+     "ghibah"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Avoid playing loud {music} which may irritate neighbours.",
+    "gap": "music",
+    "answers": [
+     "music"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Welcome guests {wholeheartedly} and serve them generously.",
+    "gap": "wholeheartedly",
+    "answers": [
+     "wholeheartedly",
+     "warmly"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 4,
+  "title": "Pillars of Islam and Paradise",
+  "text": "A man asked the Messenger of Allah: Do you think if I perform the obligatory prayers, fast in Ramadan, treat as lawful that which is lawful and treat as forbidden that which is forbidden, and do nothing further, I shall enter paradise? He said: Yes.",
+  "keys": [
+   [
+    "prayers",
+    "prayer",
+    "salah",
+    "namaz"
+   ],
+   [
+    "fast",
+    "fasting",
+    "fasts",
+    "fasted"
+   ],
+   [
+    "ramadan",
+    "ramzan"
+   ],
+   [
+    "lawful",
+    "halal"
+   ],
+   [
+    "forbidden",
+    "haram",
+    "unlawful"
+   ],
+   [
+    "paradise",
+    "jannah",
+    "heaven"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "📋",
+    "title": "The basic requirements of a good Muslim",
+    "full": "This Hadith very clearly outlines the basic requirements of being a good Muslim. One may do as much as one can to gain Allah's pleasure, but it also shows that Allah does not burden mankind with the impossible."
+   },
+   {
+    "icon": "🕌",
+    "title": "Prayer and fasting as pillars",
+    "full": "The importance of prayer and fasting are highlighted here as pillars of Islam."
+   },
+   {
+    "icon": "⚖️",
+    "title": "Clear rules on lawful and unlawful",
+    "full": "Similarly Allah has laid down clear rules about lawful and unlawful and He expects Muslims to live accordingly."
+   },
+   {
+    "icon": "🌿",
+    "title": "The basics lead to Paradise",
+    "full": "It is by following these basic Islamic principles that Paradise can be attained and the Holy Prophet (PBUH) in this Hadith confirms this."
+   },
+   {
+    "icon": "🤲",
+    "title": "The Arab promised Paradise",
+    "full": "In another Hadith the Holy Prophet (PBUH) assured an Arab that he would enter Paradise if he had pure belief in Allah and followed the Pillars of Islam like prayer, fasting and zakat — which proves that these are the prerequisite for success in the Hereafter."
+   }
+  ],
+  "act": [
+   {
+    "icon": "✅",
+    "title": "Obey God through the pillars",
+    "full": "Muslims should always be obedient towards God by following the pillars of Islam like prayer and fasting so that they should be blessed with Paradise."
+   },
+   {
+    "icon": "🚫",
+    "title": "Avoid alcohol, gambling and riba",
+    "full": "However they should also be very careful about halal and haram e.g. they must avoid alcohol, gambling and riba-based transactions as such actions are strongly forbidden in Islam. The Holy Quran says: \"Allah has allowed trade but banned usury.\""
+   },
+   {
+    "icon": "📖",
+    "title": "Follow the Qur'an and Sunnah",
+    "full": "They should live their lives by following the straight path shown by Allah through the Holy Quran and the Sunnah of the Holy Prophet (PBUH)."
+   },
+   {
+    "icon": "🌟",
+    "title": "Success in the Hereafter",
+    "full": "If they do this they will surely be successful in the Hereafter."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "Allah does not burden mankind with the {impossible}.",
+    "gap": "impossible",
+    "answers": [
+     "impossible"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "Prayer and fasting are highlighted here as {pillars} of Islam.",
+    "gap": "pillars",
+    "answers": [
+     "pillars",
+     "pillar"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "Allah has laid down clear rules about lawful and {unlawful}.",
+    "gap": "unlawful",
+    "answers": [
+     "unlawful",
+     "haram",
+     "forbidden"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Avoid alcohol, gambling and {riba}-based transactions.",
+    "gap": "riba",
+    "answers": [
+     "riba",
+     "usury",
+     "interest"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Follow the straight path shown in the Holy Quran and the {sunnah}.",
+    "gap": "sunnah",
+    "answers": [
+     "sunnah",
+     "sunna"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 5,
+  "title": "Charity in All Forms (Sadaqa)",
+  "text": "Every person's every joint must perform a charity every day the sun comes up: to act justly between two people is a charity; to help a man with his mount, lifting him onto it or hoisting up his belongings onto it is a charity; a good word is a charity; every step you take to prayers is a charity; and removing a harmful thing from the road is a charity.",
+  "keys": [
+   [
+    "joint",
+    "joints",
+    "body"
+   ],
+   [
+    "charity",
+    "sadaqa",
+    "sadaqah",
+    "charitable"
+   ],
+   [
+    "justly",
+    "just",
+    "justice",
+    "fair",
+    "fairly"
+   ],
+   [
+    "mount",
+    "animal",
+    "horse",
+    "camel",
+    "belongings"
+   ],
+   [
+    "word",
+    "words"
+   ],
+   [
+    "prayers",
+    "prayer",
+    "salah",
+    "namaz",
+    "mosque"
+   ],
+   [
+    "harmful",
+    "harm",
+    "road",
+    "path",
+    "obstacle"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "✨",
+    "title": "Every good deed counts, big or small",
+    "full": "This Hadith highlights the importance of good deeds, no matter how great or small, towards one's fellow beings."
+   },
+   {
+    "icon": "💭",
+    "title": "Allah sees intention and deeds",
+    "full": "Another aspect that is highlighted is Allah's acceptance and the recognition of goodness on our part — He sees the intention as well as the deeds."
+   },
+   {
+    "icon": "🤲",
+    "title": "Sadaqa is more than money",
+    "full": "Sadaqa not only means the giving of charity in money or goods to the poor and deserving but also includes many charitable acts big or small which are usually ignored."
+   }
+  ],
+  "act": [
+   {
+    "icon": "🩹",
+    "title": "Help the sick, the blind and small children",
+    "full": "Muslims should practise different acts of charity in their everyday life e.g. they should attend to the sick, help the blind to cross the road and protect the children from the traffic rush."
+   },
+   {
+    "icon": "⚖️",
+    "title": "Be fair when classmates argue",
+    "full": "Similarly if there is any conflict between class fellows, instead of taking the side of friends, we should act fairly."
+   },
+   {
+    "icon": "🕌",
+    "title": "Worship plus service builds a pious society",
+    "full": "Such acts will be blessed by Allah and will help to create a pious society as the Holy Prophet (PBUH) by his own example showed how worship of Allah through prayer, fasting etc. and service to humanity established an exemplary Muslim community."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "Good deeds count, no matter how great or {small}.",
+    "gap": "small",
+    "answers": [
+     "small"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "Allah sees the {intention} as well as the deeds.",
+    "gap": "intention",
+    "answers": [
+     "intention",
+     "intentions",
+     "niyyah",
+     "niyat"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Attend to the sick and help the {blind} to cross the road.",
+    "gap": "blind",
+    "answers": [
+     "blind"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "If classmates argue, act {fairly} instead of taking sides.",
+    "gap": "fairly",
+    "answers": [
+     "fairly",
+     "fair",
+     "justly"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 6,
+  "title": "Forbidding Evil",
+  "text": "Whosoever of you sees an evil action, let him change it with his hand, and if he is not able to do so then with his tongue, and if he is not able to do so then with his heart, and that is the weakest of faith.",
+  "keys": [
+   [
+    "evil",
+    "wrong",
+    "sin"
+   ],
+   [
+    "hand",
+    "hands"
+   ],
+   [
+    "tongue",
+    "speak",
+    "words",
+    "voice"
+   ],
+   [
+    "heart",
+    "hearts"
+   ],
+   [
+    "weakest",
+    "weak"
+   ],
+   [
+    "faith",
+    "iman"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "🛑",
+    "title": "A duty to stop evil",
+    "full": "The Holy Prophet (PBUH) explains that a Muslim is duty bound to contain evil."
+   },
+   {
+    "icon": "✋",
+    "title": "Hand, tongue, heart",
+    "full": "It is a sign of strength of one's faith to physically stop people from doing wrong, if that is not possible then to speak out against it, and even if that is not possible, to consider a wrong act as sinful."
+   },
+   {
+    "icon": "🤝",
+    "title": "Promote good, forbid evil",
+    "full": "Therefore, this Hadith very clearly and forcefully clarifies the moral obligation that Muslims have to promote good and forbid evil as the Holy Quran says: \"Help one another in matters of goodness and piety but do not help one another in matters of sins and transgression.\""
+   }
+  ],
+  "act": [
+   {
+    "icon": "💪",
+    "title": "Fight against evil",
+    "full": "Muslims should fight against evil."
+   },
+   {
+    "icon": "📝",
+    "title": "Stop friends cheating in tests",
+    "full": "We should fight evil with our hands or voices or thoughts e.g. we should stop our friends from cheating in tests."
+   },
+   {
+    "icon": "🗣️",
+    "title": "Speak against backbiting and lying",
+    "full": "Similarly we should forcefully condemn backbiting and lying etc. to prove that we are true Muslims."
+   },
+   {
+    "icon": "🌱",
+    "title": "A modest, pure society",
+    "full": "Such acts will also promote modesty and purity in society."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "A Muslim is duty bound to contain {evil}.",
+    "gap": "evil",
+    "answers": [
+     "evil"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "Stop it, speak out, or at least consider a wrong act {sinful}.",
+    "gap": "sinful",
+    "answers": [
+     "sinful",
+     "sin",
+     "wrong"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Stop our friends from {cheating} in tests.",
+    "gap": "cheating",
+    "answers": [
+     "cheating",
+     "cheat"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Forcefully condemn backbiting and {lying}.",
+    "gap": "lying",
+    "answers": [
+     "lying",
+     "lies"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 7,
+  "title": "The Most Excellent of Men — Jihad",
+  "text": "It was said: O Messenger of Allah, who is the most excellent of men? The Messenger of Allah said: The believer who strives in the way of Allah with his person and his property.",
+  "keys": [
+   [
+    "excellent",
+    "best"
+   ],
+   [
+    "believer",
+    "believes",
+    "muslim"
+   ],
+   [
+    "strives",
+    "strive",
+    "struggle",
+    "struggles",
+    "jihad"
+   ],
+   [
+    "way",
+    "cause",
+    "sake"
+   ],
+   [
+    "allah",
+    "god"
+   ],
+   [
+    "person",
+    "self",
+    "life",
+    "himself"
+   ],
+   [
+    "property",
+    "wealth",
+    "money"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "💪",
+    "title": "Striving with self and wealth",
+    "full": "This Hadith defines what makes a person the best — when he struggles in the way of Allah with himself and with his wealth."
+   },
+   {
+    "icon": "🔁",
+    "title": "Allah replaces what you spend",
+    "full": "The Quran says: \"And whatsoever you spend of anything (in Allah's cause) He will replace it.\""
+   },
+   {
+    "icon": "⚖️",
+    "title": "A society of justice and piety",
+    "full": "This struggle establishes a society based on the right moral principles of justice and piety as laid down in Islam."
+   },
+   {
+    "icon": "🎁",
+    "title": "Spending and striving are both rewarded",
+    "full": "One who spends in the way of Allah will be rewarded as well as the one who fights in the way of Allah will also be granted the best recompense."
+   }
+  ],
+  "act": [
+   {
+    "icon": "🌙",
+    "title": "Tahajjud, Itikaf, funding someone's Hajj",
+    "full": "Muslims should follow this Hadith by sacrificing their time, money, and even life in the way of Allah e.g. a true believer rises before Fajr to offer Tahajjud prayers, or sits in Itikaf in the month of Ramadan or finances the Hajj of a less fortunate Muslim; they are all performing Jihad."
+   },
+   {
+    "icon": "🏛️",
+    "title": "Use wealth for a just society",
+    "full": "Similarly, when a Muslim is required to use his wealth to establish a just society based on good principles, he should do so."
+   },
+   {
+    "icon": "🐪",
+    "title": "The companions at Tabuk",
+    "full": "This will be in accordance with the examples of the Holy Prophet (PBUH) and the companions who were always ready to strive for Islam — like the companions who generously contributed at the time of Tabuk expedition."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "The best person struggles in the way of Allah with himself and his {wealth}.",
+    "gap": "wealth",
+    "answers": [
+     "wealth",
+     "property",
+     "money"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "Whatever you spend in Allah's cause, He will {replace} it.",
+    "gap": "replace",
+    "answers": [
+     "replace"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Rise before Fajr to offer {tahajjud} prayers.",
+    "gap": "tahajjud",
+    "answers": [
+     "tahajjud"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Like the companions who gave generously for the {tabuk} expedition.",
+    "gap": "tabuk",
+    "answers": [
+     "tabuk"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 8,
+  "title": "Categories of Martyrdom",
+  "text": "Whom do you count to be a martyr among you? They said: whoever is killed in the way of Allah is a martyr. He said: In that case the martyrs of my community will be very few! He who is killed in the way of Allah is a martyr, he who dies a natural death in the way of Allah is a martyr, he who dies in the plague in the way of Allah is a martyr, he who dies of cholera in the way of Allah is a martyr.",
+  "keys": [
+   [
+    "martyr",
+    "martyrs",
+    "shaheed",
+    "shahid"
+   ],
+   [
+    "killed",
+    "dies",
+    "die"
+   ],
+   [
+    "natural",
+    "naturally"
+   ],
+   [
+    "plague"
+   ],
+   [
+    "cholera"
+   ],
+   [
+    "way",
+    "cause",
+    "sake"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "🕊️",
+    "title": "Who is a martyr?",
+    "full": "This Hadith clarifies the concept of martyrdom. A martyr is one who voluntarily gives his life for the sake of Allah while fighting on the battlefield."
+   },
+   {
+    "icon": "➕",
+    "title": "More kinds of martyrs",
+    "full": "The Hadith, however, mentions more categories of martyrs who will be rewarded on the Day of Judgment."
+   },
+   {
+    "icon": "🐎",
+    "title": "Dying naturally in Allah's cause",
+    "full": "These categories contain the one who dies naturally in the cause of Allah — signifying a person whose death is not because of being killed in war but on account of some other things while going for Jihad such as falling from a horse, or dying while defending his family or property."
+   },
+   {
+    "icon": "🦠",
+    "title": "Death by disease or epidemic",
+    "full": "The Hadith also includes persons who die as a result of a serious and painful disease or those who meet a sudden death due to an epidemic."
+   }
+  ],
+  "act": [
+   {
+    "icon": "💪",
+    "title": "Always ready to strive",
+    "full": "Muslims should always be ready to strive in the way of Allah so that if they die while performing any kind of Jihad, they should be included among martyrs."
+   },
+   {
+    "icon": "🕌",
+    "title": "Live as a practising Muslim",
+    "full": "They must be true believers and practising Muslims i.e. they live their normal lives fulfilling the teachings of Islam e.g. prayer, fasting, zakat, and Hajj and by fulfilling the rights of fellow beings like parents, neighbours, strangers etc."
+   },
+   {
+    "icon": "🌟",
+    "title": "Rewarded as martyrs",
+    "full": "In such a case if death approaches them — whether natural or accidental — they will be rewarded as martyrs."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "A martyr gives his life for Allah while fighting on the {battlefield}.",
+    "gap": "battlefield",
+    "answers": [
+     "battlefield",
+     "battle"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "Dying while defending his family or {property} also counts.",
+    "gap": "property",
+    "answers": [
+     "property"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "Those who meet a sudden death due to an {epidemic}.",
+    "gap": "epidemic",
+    "answers": [
+     "epidemic",
+     "plague"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Fulfil the rights of parents, {neighbours} and strangers.",
+    "gap": "neighbours",
+    "answers": [
+     "neighbours",
+     "neighbors",
+     "neighbour",
+     "neighbor"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 9,
+  "title": "Dignity of Labour",
+  "text": "No one eats better food than that which he eats out of the work of his hand.",
+  "keys": [
+   [
+    "eats",
+    "eat"
+   ],
+   [
+    "better",
+    "best"
+   ],
+   [
+    "food"
+   ],
+   [
+    "work",
+    "labour",
+    "labor",
+    "earn",
+    "earning",
+    "earns"
+   ],
+   [
+    "hand",
+    "hands"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "🛠️",
+    "title": "Hard work, not begging",
+    "full": "This Hadith stresses the dignity of labour and hard work. Islam discourages reliance on other people and beggary."
+   },
+   {
+    "icon": "💼",
+    "title": "Earn lawfully by your own effort",
+    "full": "The virtue of earning lawfully through individual effort is preferred and blessed by Allah and Muslims must take responsibility for earning their own livelihood."
+   },
+   {
+    "icon": "🐑",
+    "title": "Prophets earned their own living",
+    "full": "Prophets also earned their living through their own work."
+   },
+   {
+    "icon": "💧",
+    "title": "Sweat of the brow: a friend of Allah",
+    "full": "At another place, the Holy Prophet (PBUH) appreciated hard work by saying: \"One who earns his living by the sweat of his brow is a friend of Allah.\""
+   }
+  ],
+  "act": [
+   {
+    "icon": "👨‍👩‍👧",
+    "title": "Support yourself and your family",
+    "full": "A Muslim should support himself and his family through his own hard work."
+   },
+   {
+    "icon": "🚫",
+    "title": "Honest modest jobs, never bribes",
+    "full": "It is better for a Muslim to live within his means, even if it is humbly, than to earn unlawfully e.g. we should not indulge in taking bribes etc., rather should prefer to do modest jobs like waiters and salesmen."
+   },
+   {
+    "icon": "✋",
+    "title": "Discourage begging",
+    "full": "Similarly, beggary is increasing in our society; we should condemn and discourage it."
+   },
+   {
+    "icon": "🌱",
+    "title": "Self-sufficiency helps everyone",
+    "full": "This will not only promote self-sufficiency which is good for the individual but it is also good for the community."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "Islam discourages reliance on other people and {beggary}.",
+    "gap": "beggary",
+    "answers": [
+     "beggary",
+     "begging"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "One who earns his living by the {sweat} of his brow is a friend of Allah.",
+    "gap": "sweat",
+    "answers": [
+     "sweat"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "We should not indulge in taking {bribes}.",
+    "gap": "bribes",
+    "answers": [
+     "bribes",
+     "bribe",
+     "bribery"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "This promotes {selfsufficiency}, good for the individual and the community.",
+    "gap": "selfsufficiency",
+    "answers": [
+     "self-sufficiency",
+     "self sufficiency",
+     "selfsufficiency"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 10,
+  "title": "Caring for the Widow and Poor",
+  "text": "One who manages the affairs of the widow and the poor man is like the one who exerts himself in the way of Allah, or the one who stands for prayer in the night or fasts in the day.",
+  "keys": [
+   [
+    "widow",
+    "widows"
+   ],
+   [
+    "poor",
+    "needy"
+   ],
+   [
+    "manages",
+    "manage",
+    "looks",
+    "cares",
+    "care",
+    "helps",
+    "help",
+    "affairs"
+   ],
+   [
+    "allah",
+    "god"
+   ],
+   [
+    "prayer",
+    "prays",
+    "pray",
+    "night"
+   ],
+   [
+    "fasts",
+    "fast",
+    "fasting"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "👀",
+    "title": "Be aware of people's needs",
+    "full": "This Hadith clearly explains the importance of the rights of fellow beings. The Holy Prophet (PBUH) stressed upon Muslims to be aware of people's needs and attend to them."
+   },
+   {
+    "icon": "🧕",
+    "title": "Widow and poor: all the needy",
+    "full": "Although only the words \"widow\" and \"poor\" have been mentioned, they cover the whole range of indigent, invalid, and the needy people in the community."
+   },
+   {
+    "icon": "⚖️",
+    "title": "Caring counts as Jihad",
+    "full": "Efforts for their care and welfare have been regarded equivalent to Jihad."
+   },
+   {
+    "icon": "🤲",
+    "title": "Every good deed is worship",
+    "full": "It is made clear that worship is not restricted to prayers and fasting only but covers every good deed. The Holy Quran orders believers to look after the weak and vulnerable: \"Therefore, treat not the orphan with oppression and repulse not the beggar.\""
+   }
+  ],
+  "act": [
+   {
+    "icon": "🎓",
+    "title": "Help poor students finish school",
+    "full": "Muslims must always be ready and willing to help those in need e.g. financial assistance for poor students to complete their education."
+   },
+   {
+    "icon": "💚",
+    "title": "It earns Allah's pleasure",
+    "full": "Such acts of charity and kindness go on to earn Muslims Allah's pleasure."
+   },
+   {
+    "icon": "🌟",
+    "title": "A reward like the pillars and Jihad",
+    "full": "If they look after the less fortunate ones then their reward will be equivalent to those who practise pillars of Islam or fight in Allah's way."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "The Prophet stressed being aware of people's {needs}.",
+    "gap": "needs",
+    "answers": [
+     "needs",
+     "need"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "Efforts for their care have been regarded equivalent to {jihad}.",
+    "gap": "jihad",
+    "answers": [
+     "jihad"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "Treat not the orphan with oppression and repulse not the {beggar}.",
+    "gap": "beggar",
+    "answers": [
+     "beggar"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Give financial assistance to poor {students} to complete their education.",
+    "gap": "students",
+    "answers": [
+     "students",
+     "student"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 11,
+  "title": "Caring for Orphans",
+  "text": "I and the man who brings up an orphan will be in paradise like this. And he pointed with his two fingers, the index finger and the middle finger.",
+  "keys": [
+   [
+    "orphan",
+    "orphans"
+   ],
+   [
+    "paradise",
+    "jannah",
+    "heaven"
+   ],
+   [
+    "fingers",
+    "finger"
+   ],
+   [
+    "index"
+   ],
+   [
+    "middle"
+   ],
+   [
+    "brings",
+    "raises",
+    "raise",
+    "looks",
+    "cares",
+    "care"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "🌿",
+    "title": "Paradise with the Prophet",
+    "full": "This Hadith teaches that Muslims can go to paradise with the Holy Prophet (PBUH) if they do good. The Holy Prophet (PBUH) particularly recommended the good deed of looking after orphans."
+   },
+   {
+    "icon": "✌️",
+    "title": "Two fingers: closeness",
+    "full": "The mention of the two fingers symbolizes the \"closeness\" to the Prophet (PBUH) for those who adopt orphans with kindness and love."
+   },
+   {
+    "icon": "🏠",
+    "title": "The best home treats an orphan well",
+    "full": "In another Hadith, the Holy Prophet (PBUH) regarded that house as the best where an orphan is treated well. The Prophet (PBUH) declared the worst home is one in which an orphan is not treated with affection."
+   },
+   {
+    "icon": "🤍",
+    "title": "The Prophet was an orphan too",
+    "full": "Therefore, as an orphan himself, he (PBUH) especially recommended Muslims to care for orphans."
+   }
+  ],
+  "act": [
+   {
+    "icon": "🎒",
+    "title": "Pay a poor child's school fees",
+    "full": "The teaching of this Hadith encourages Muslims to care for orphans and other vulnerable people e.g. we can pay the school fee of a poor child so that he should not be deprived of his education."
+   },
+   {
+    "icon": "🏡",
+    "title": "Give to orphanages, adopt",
+    "full": "Similarly we should donate generously to orphanages and try to adopt an orphan child to look after him."
+   },
+   {
+    "icon": "🌟",
+    "title": "Follow the Prophet, be rewarded",
+    "full": "In this way we will follow the teachings of the Holy Prophet (PBUH) and will therefore be rewarded."
+   },
+   {
+    "icon": "🤝",
+    "title": "A caring, cooperative society",
+    "full": "Such steps will also increase care, cooperation and positive feelings within the members of society."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "The two fingers symbolise {closeness} to the Prophet.",
+    "gap": "closeness",
+    "answers": [
+     "closeness",
+     "close",
+     "near"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "The worst home is one in which an orphan is not treated with {affection}.",
+    "gap": "affection",
+    "answers": [
+     "affection",
+     "love",
+     "kindness"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Pay the school {fee} of a poor child.",
+    "gap": "fee",
+    "answers": [
+     "fee",
+     "fees"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Donate generously to {orphanages}.",
+    "gap": "orphanages",
+    "answers": [
+     "orphanages",
+     "orphanage"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 12,
+  "title": "Gentle Leadership — Abu Musa and Mu'adh",
+  "text": "The Messenger of Allah sent Abu Musa and Mu'adh ibn Jabal to Yemen, and he sent each of them to govern a part. Then he said: Be gentle and do not be hard, and cause rejoicing and do not alienate.",
+  "keys": [
+   [
+    "musa"
+   ],
+   [
+    "muadh",
+    "mu'adh",
+    "muaz",
+    "maaz"
+   ],
+   [
+    "yemen"
+   ],
+   [
+    "gentle",
+    "soft",
+    "kind"
+   ],
+   [
+    "hard",
+    "harsh"
+   ],
+   [
+    "rejoicing",
+    "rejoice",
+    "joy",
+    "happy",
+    "happiness"
+   ],
+   [
+    "alienate",
+    "alienation",
+    "push"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "😊",
+    "title": "Gentle rule that brings joy",
+    "full": "The teaching of this Hadith is that Muslims must always be gentle to others and cause rejoicing when they rule."
+   },
+   {
+    "icon": "🤝",
+    "title": "Lead by encouragement, not force",
+    "full": "Muslims must also act fairly when they govern. The Hadith focuses on Muslim leadership being helpful to those who are led and that it should never be by force rather by encouragement."
+   },
+   {
+    "icon": "💞",
+    "title": "Rulers who love and are loved",
+    "full": "The Holy Prophet (PBUH) is quoted as saying that the best rulers were those who were loved by the people and who loved their people."
+   },
+   {
+    "icon": "🌸",
+    "title": "Polite, affectionate rulers",
+    "full": "So, Muslim rulers are always polite and affectionate."
+   }
+  ],
+  "act": [
+   {
+    "icon": "🧑‍🏫",
+    "title": "Teachers encourage weak students",
+    "full": "Muslims can put the teaching of this Hadith into practice by being gentle towards others and by making them rejoice due to their actions e.g. a teacher should not discourage a weak student rather motivate him to work harder to get through the exam."
+   },
+   {
+    "icon": "💡",
+    "title": "A fair government: less load shedding",
+    "full": "Also a Muslim government should always be fair in its actions e.g. the government of Pakistan should work sincerely to reduce load shedding of electricity so that people live comfortably."
+   },
+   {
+    "icon": "🕊️",
+    "title": "Less aggression and despair",
+    "full": "Such actions will reduce aggression and despair in society."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "Muslim leadership should never be by force but by {encouragement}.",
+    "gap": "encouragement",
+    "answers": [
+     "encouragement",
+     "encouraging"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "The best rulers were those who were {loved} by the people.",
+    "gap": "loved",
+    "answers": [
+     "loved",
+     "liked"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "A teacher should {motivate} a weak student.",
+    "gap": "motivate",
+    "answers": [
+     "motivate",
+     "encourage"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "The government should work sincerely to reduce load {shedding}.",
+    "gap": "shedding",
+    "answers": [
+     "shedding"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 13,
+  "title": "Studying the Quran",
+  "text": "He who studies the Qur'an is like the owner of tethered camels. If he attends to them he will keep hold of them, but if he lets them loose they will go away.",
+  "keys": [
+   [
+    "quran",
+    "qur'an",
+    "koran"
+   ],
+   [
+    "studies",
+    "study",
+    "learn",
+    "learns",
+    "reads",
+    "recite"
+   ],
+   [
+    "camels",
+    "camel"
+   ],
+   [
+    "tethered",
+    "tied"
+   ],
+   [
+    "attends",
+    "attend",
+    "care",
+    "looks",
+    "tend"
+   ],
+   [
+    "loose",
+    "free",
+    "away",
+    "lose"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "📖",
+    "title": "Learn and understand the Qur'an",
+    "full": "Muslims believe that learning and understanding the teachings of the Qur'an is very important."
+   },
+   {
+    "icon": "🐪",
+    "title": "Keep hold, like tethered camels",
+    "full": "As by tending to camels one not only keeps a hold of them but benefits from them, similarly by reading the Holy Qur'an regularly Muslims hold on to the rope of Allah and practise being good, thus earning the pleasure of Allah."
+   },
+   {
+    "icon": "🎓",
+    "title": "The best learn it and teach it",
+    "full": "The Holy Prophet (PBUH) has stressed upon the reciting and teaching the Holy Qur'an: \"The best amongst you is the one who learns the Quran and teaches it.\""
+   }
+  ],
+  "act": [
+   {
+    "icon": "📿",
+    "title": "Recite regularly, learn du'aas",
+    "full": "Muslims can put the teachings of this Hadith into action by reciting the Qur'an regularly. They can learn du'aas if not become Hafiz-ul-Qur'an."
+   },
+   {
+    "icon": "💡",
+    "title": "Understand its meaning",
+    "full": "Muslims should not only learn the Holy Quran in Arabic but also strive to understand its meaning."
+   },
+   {
+    "icon": "🧑‍🏫",
+    "title": "Teach it to others",
+    "full": "They should also try to teach Quran to those who do not know it."
+   },
+   {
+    "icon": "🌿",
+    "title": "A righteous society",
+    "full": "This will help to create a righteous society which will be following the straight path shown by Allah given in the Holy Quran and so eventually will be blessed by God in both the worlds."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "By reading the Qur'an regularly Muslims hold on to the {rope} of Allah.",
+    "gap": "rope",
+    "answers": [
+     "rope"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "The best amongst you is the one who learns the Quran and {teaches} it.",
+    "gap": "teaches",
+    "answers": [
+     "teaches",
+     "teach"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Learn {duaas} if not become Hafiz-ul-Qur'an.",
+    "gap": "duaas",
+    "answers": [
+     "du'aas",
+     "duaas",
+     "duas",
+     "dua",
+     "du'as"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Strive to understand its {meaning}.",
+    "gap": "meaning",
+    "answers": [
+     "meaning"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 14,
+  "title": "Fairness in Trade",
+  "text": "May God show mercy to a man who is kindly when he sells, when he buys, and when he demands his money back.",
+  "keys": [
+   [
+    "god",
+    "allah"
+   ],
+   [
+    "mercy",
+    "merciful"
+   ],
+   [
+    "kindly",
+    "kind",
+    "kindness",
+    "gentle"
+   ],
+   [
+    "sells",
+    "sell",
+    "selling"
+   ],
+   [
+    "buys",
+    "buy",
+    "buying"
+   ],
+   [
+    "demands",
+    "demand",
+    "asks",
+    "back",
+    "repay",
+    "money"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "⚖️",
+    "title": "Be fair when buying and selling",
+    "full": "This Hadith teaches that Muslims should be fair in all their trade dealings. They should be honest and fair in all aspects of trade whether buying or selling."
+   },
+   {
+    "icon": "💚",
+    "title": "Allah favours fair dealing",
+    "full": "Allah will look favourably upon a man who deals with others fairly and kindly in all he does."
+   },
+   {
+    "icon": "⏳",
+    "title": "Give a debtor more time",
+    "full": "Leniency should also be shown to the person who has borrowed money and is unable to pay it back as the Holy Prophet (PBUH) has said: \"If the debtor is in difficulty, grant him time till it is easy for him to repay.\""
+   }
+  ],
+  "act": [
+   {
+    "icon": "🏷️",
+    "title": "No sub-standard goods, fair prices",
+    "full": "Muslims must always be honest in trade dealings. They should not sell sub-standard things and likewise when they buy something they must pay a fair price and not take advantage of the seller's situation."
+   },
+   {
+    "icon": "🔁",
+    "title": "Fair returns and refunds",
+    "full": "If something is returned there must be a genuine reason or if something is faulty Muslims should be fair in giving a refund."
+   },
+   {
+    "icon": "🐪",
+    "title": "The Prophet's honest trading",
+    "full": "The Holy Prophet (PBUH) himself was a trader and he earned the respect of Hazrat Khadija because of his honesty when she employed him to conduct her business."
+   },
+   {
+    "icon": "🤲",
+    "title": "Be flexible with loans",
+    "full": "Similarly if we give a loan to a needy person then we should be as flexible as possible in demanding its return. If we are aware of his difficulties then we should give him enough time to return the loan."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "If the debtor is in difficulty, grant him {time} till it is easy for him to repay.",
+    "gap": "time",
+    "answers": [
+     "time"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "They should not sell {substandard} things.",
+    "gap": "substandard",
+    "answers": [
+     "sub-standard",
+     "substandard"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "The Prophet earned the respect of Hazrat {khadija} because of his honesty.",
+    "gap": "khadija",
+    "answers": [
+     "khadija",
+     "khadijah"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Give a needy person enough time to return the {loan}.",
+    "gap": "loan",
+    "answers": [
+     "loan"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 15,
+  "title": "Mercy to Others",
+  "text": "God will not show mercy to him who does not show mercy to others.",
+  "keys": [
+   [
+    "god",
+    "allah"
+   ],
+   [
+    "mercy",
+    "merciful"
+   ],
+   [
+    "others",
+    "people",
+    "everyone"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "🔄",
+    "title": "How we treat others, God treats us",
+    "full": "Mercy and kindness are integral to Islam and a Muslim's conduct towards others influences his treatment by God."
+   },
+   {
+    "icon": "🤲",
+    "title": "Treat others as you want Allah to treat you",
+    "full": "Muslims must treat others as they would want Allah to treat them."
+   },
+   {
+    "icon": "🕊️",
+    "title": "Pardon and forgive",
+    "full": "The Holy Quran says: \"Let them pardon and forgive. Do you not love that Allah should forgive you?\""
+   },
+   {
+    "icon": "🌍",
+    "title": "Be kind to those on earth",
+    "full": "The Holy Prophet (PBUH) has also preached mercifulness: \"Be kind to those who are on earth, the One Who is in the heavens will be kind to you.\""
+   }
+  ],
+  "act": [
+   {
+    "icon": "🤝",
+    "title": "Forgive friends and classmates",
+    "full": "God will show mercy to those who practise it. Muslims should always be aware of God's forgiving nature and put this belief into practice in their own lives e.g. we should always be ready to forgive the mistakes of our friends, classmates and servants."
+   },
+   {
+    "icon": "🌿",
+    "title": "Be patient, not harsh",
+    "full": "In case of any problem instead of being harsh and aggressive towards others we should be patient and tolerant."
+   },
+   {
+    "icon": "🕋",
+    "title": "The Prophet forgave at Makkah",
+    "full": "This will be in accordance with the example of the Holy Prophet (PBUH) when he forgave his worst enemies after the conquest of Makka."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "Mercy and kindness are {integral} to Islam.",
+    "gap": "integral",
+    "answers": [
+     "integral"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "Let them pardon and {forgive}.",
+    "gap": "forgive",
+    "answers": [
+     "forgive"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Be patient and {tolerant} instead of harsh and aggressive.",
+    "gap": "tolerant",
+    "answers": [
+     "tolerant",
+     "patient"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "The Prophet forgave his worst enemies after the conquest of {makka}.",
+    "gap": "makka",
+    "answers": [
+     "makka",
+     "makkah",
+     "mecca",
+     "makkah"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 16,
+  "title": "Muslim Brotherhood",
+  "text": "The believers are like a single man; if his eye is affected he is affected, and if his head is affected he is all affected.",
+  "keys": [
+   [
+    "believers",
+    "believer",
+    "muslims"
+   ],
+   [
+    "single",
+    "one"
+   ],
+   [
+    "man",
+    "body",
+    "person"
+   ],
+   [
+    "eye",
+    "eyes"
+   ],
+   [
+    "head"
+   ],
+   [
+    "affected",
+    "hurt",
+    "suffers",
+    "pain"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "💞",
+    "title": "How believers feel for each other",
+    "full": "This Hadith teaches about Muslim belief in brotherhood. It teaches Muslims about community relations and how they should feel and act towards other believers."
+   },
+   {
+    "icon": "🧠",
+    "title": "Brotherhood is like the head",
+    "full": "Just as the head is the command centre and vital to humans, similarly brotherhood is essential to all Muslims."
+   },
+   {
+    "icon": "🔗",
+    "title": "Unity breaks when we stop caring",
+    "full": "Muslims are joined together by their common faith and it is when they stop caring about the pain and suffering of others that this unity and brotherhood gets broken."
+   },
+   {
+    "icon": "🤝",
+    "title": "A single brotherhood",
+    "full": "The Holy Quran stresses upon this by saying: \"The believers are but a single brotherhood.\""
+   }
+  ],
+  "act": [
+   {
+    "icon": "🌍",
+    "title": "Feel others' suffering",
+    "full": "Muslims should always try to be aware of the sufferings of others around them, be it their family, friends, community or other Muslims around the world."
+   },
+   {
+    "icon": "🐪",
+    "title": "The Ansar and Muhajirun",
+    "full": "This principle was put into practice by the Holy Prophet (PBUH) when he declared the Ansar and Muhajirun as brothers."
+   },
+   {
+    "icon": "🕊️",
+    "title": "Support Palestine and Kashmir",
+    "full": "This brotherhood is being practised by Muslims all over the world when they support their oppressed Muslim brothers in Palestine and Kashmir."
+   },
+   {
+    "icon": "🏚️",
+    "title": "The 2005 earthquake aid",
+    "full": "Similarly when there was a devastating earthquake in Pakistan in 2005, aid was provided by different Muslim and other countries creating an excellent example of universal brotherhood."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "Just as the head is the {command} centre, brotherhood is essential to all Muslims.",
+    "gap": "command",
+    "answers": [
+     "command"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "The believers are but a single {brotherhood}.",
+    "gap": "brotherhood",
+    "answers": [
+     "brotherhood"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Muslims support their oppressed brothers in Palestine and {kashmir}.",
+    "gap": "kashmir",
+    "answers": [
+     "kashmir"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Aid came after the devastating earthquake in Pakistan in {year}.",
+    "gap": "year",
+    "answers": [
+     "2005"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 17,
+  "title": "Modesty",
+  "text": "Modesty produces nothing but good.",
+  "keys": [
+   [
+    "modesty",
+    "modest",
+    "haya"
+   ],
+   [
+    "nothing",
+    "only"
+   ],
+   [
+    "good",
+    "goodness"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "🔑",
+    "title": "The key to good conduct",
+    "full": "This Hadith emphasizes modesty as being the key to good conduct which prevents a person from wrong doings."
+   },
+   {
+    "icon": "🌱",
+    "title": "Builds character and integrity",
+    "full": "Modesty develops a person's character and leads him towards integrity. Thus a modest person will always strive to do his best in all that he undertakes."
+   },
+   {
+    "icon": "🤍",
+    "title": "Humility, simplicity, decency",
+    "full": "Modesty also includes humility, simplicity, decency, forgiveness etc. Therefore, it is strongly linked to faith as it is a state of mental piety."
+   },
+   {
+    "icon": "🌿",
+    "title": "Modesty is from faith",
+    "full": "The Holy Prophet (PBUH) has said: \"Modesty is from faith and faith is in Paradise. Indecency is from evil and evil is in fire.\""
+   }
+  ],
+  "act": [
+   {
+    "icon": "👀",
+    "title": "Lower your gaze",
+    "full": "Modesty must be practised in all actions of a Muslim e.g. lowering his gaze in the presence of the opposite gender which protects him against immorality."
+   },
+   {
+    "icon": "🤝",
+    "title": "Others before yourself",
+    "full": "Similarly, Muslims should think of others before themselves like the Holy Prophet (PBUH) who was a perfect example of modesty e.g. he forgave his worst enemies after the conquest of Makkah."
+   },
+   {
+    "icon": "🏘️",
+    "title": "A decent, respected society",
+    "full": "Therefore, concern for others that springs from modesty eliminates many social evils which not only earns the modest person the respect of others but also establishes a decent society."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "Modesty develops a person's character and leads him towards {integrity}.",
+    "gap": "integrity",
+    "answers": [
+     "integrity"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "Modesty is from faith and faith is in {paradise}.",
+    "gap": "paradise",
+    "answers": [
+     "paradise",
+     "jannah"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Lowering his {gaze} in the presence of the opposite gender.",
+    "gap": "gaze",
+    "answers": [
+     "gaze"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 18,
+  "title": "Faith and Pride",
+  "text": "He who has in his heart as much faith as a grain of mustard seed will not enter hell, and he who has in his heart as much pride as a grain of mustard seed will not enter paradise.",
+  "keys": [
+   [
+    "heart",
+    "hearts"
+   ],
+   [
+    "faith",
+    "iman",
+    "belief"
+   ],
+   [
+    "grain"
+   ],
+   [
+    "mustard"
+   ],
+   [
+    "seed"
+   ],
+   [
+    "hell",
+    "jahannam",
+    "fire"
+   ],
+   [
+    "pride",
+    "arrogance",
+    "proud"
+   ],
+   [
+    "paradise",
+    "jannah",
+    "heaven"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "⚖️",
+    "title": "Faith leads to Paradise, pride to Hell",
+    "full": "The primary teaching of this Hadith is that Muslims must have faith in their heart. It is having this faith which will lead all Muslims to paradise whereas pride will only lead to hell."
+   },
+   {
+    "icon": "🚶",
+    "title": "Do not walk with arrogance",
+    "full": "The Holy Quran condemns pride as it says: \"And walk not on earth with conceit and arrogance.\""
+   },
+   {
+    "icon": "🤲",
+    "title": "Allah loves humility",
+    "full": "Humility is a quality which is liked by Allah whereas arrogance is associated with evil."
+   },
+   {
+    "icon": "🌱",
+    "title": "Even tiny amounts matter",
+    "full": "This Hadith therefore tells that any amount of faith can lead to paradise and a tiny amount of pride can lead to hell as they are opposite characteristics."
+   }
+  ],
+  "act": [
+   {
+    "icon": "💰",
+    "title": "Share wealth, don't look down on others",
+    "full": "Muslims must have faith in their hearts. They should increase their faith and resist pride e.g. the rich should know that their wealth is Allah's gift and they should express their gratitude to Allah by sharing their wealth with others (giving charities) instead of looking down upon them."
+   },
+   {
+    "icon": "🕊️",
+    "title": "No hatred or jealousy",
+    "full": "In this way not only will they remain faithful believers but this will also eliminate hatred and jealousy from society."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "Walk not on earth with conceit and {arrogance}.",
+    "gap": "arrogance",
+    "answers": [
+     "arrogance"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "{humility} is a quality which is liked by Allah.",
+    "gap": "humility",
+    "answers": [
+     "humility"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "The rich should know that their wealth is Allah's {gift}.",
+    "gap": "gift",
+    "answers": [
+     "gift"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "This will eliminate hatred and {jealousy} from society.",
+    "gap": "jealousy",
+    "answers": [
+     "jealousy",
+     "envy"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 19,
+  "title": "This World as a Temporary Abode",
+  "text": "The world is the believer's prison and the unbeliever's paradise.",
+  "keys": [
+   [
+    "world",
+    "dunya"
+   ],
+   [
+    "believer",
+    "believers",
+    "muslim"
+   ],
+   [
+    "prison",
+    "jail"
+   ],
+   [
+    "unbeliever",
+    "unbelievers",
+    "disbeliever",
+    "kafir"
+   ],
+   [
+    "paradise",
+    "jannah",
+    "heaven"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "⏳",
+    "title": "This world is a temporary place",
+    "full": "A prison is a confined place where a person lives temporarily and has to abide by its laws. He is not free to do as he pleases. Similarly, this world is a temporary place for a believer and his ultimate goal is Paradise."
+   },
+   {
+    "icon": "🧳",
+    "title": "Live like a traveller",
+    "full": "The Holy Prophet (PBUH) has said: \"Live in this world as a stranger or a wayfarer.\" This means that one's life is a passage through this world and the real destination is heaven."
+   },
+   {
+    "icon": "🌍",
+    "title": "The unbeliever's paradise",
+    "full": "On the other hand, for the unbeliever, this life is everything as he does not believe in the life after death. He lives in this world without any concept of accountability and hence indulges in sin and the gratifications of his desires. This is why this world is his paradise."
+   }
+  ],
+  "act": [
+   {
+    "icon": "📿",
+    "title": "Remember Allah always",
+    "full": "Muslims should always remember Allah and pray to Him. By remembering Allah at all times they can go about their daily lives without deviating from the path preferred by Allah."
+   },
+   {
+    "icon": "⚖️",
+    "title": "Don't forget you are answerable",
+    "full": "Muslims sometimes get so engrossed in this world that they may forget about being answerable to Allah, whereas those who remember Allah will strive to do good and treat this world as a temporary abode."
+   },
+   {
+    "icon": "🌟",
+    "title": "Aim for the afterlife",
+    "full": "There is an afterlife far better than what this world has to offer and Muslims should strive to attain success in it."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "Live in this world as a stranger or a {wayfarer}.",
+    "gap": "wayfarer",
+    "answers": [
+     "wayfarer",
+     "traveller",
+     "traveler"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "This world is a {temporary} place for a believer.",
+    "gap": "temporary",
+    "answers": [
+     "temporary"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "Those who remember Allah treat this world as a temporary {abode}.",
+    "gap": "abode",
+    "answers": [
+     "abode",
+     "home"
+    ]
+   }
+  ]
+ },
+ {
+  "num": 20,
+  "title": "Hearts and Deeds — Not Appearances",
+  "text": "God does not look at your forms and your possessions, but he looks at your hearts and your deeds.",
+  "keys": [
+   [
+    "god",
+    "allah"
+   ],
+   [
+    "look",
+    "looks",
+    "sees",
+    "see"
+   ],
+   [
+    "forms",
+    "form",
+    "appearance",
+    "appearances",
+    "bodies",
+    "faces"
+   ],
+   [
+    "possessions",
+    "wealth",
+    "property",
+    "belongings"
+   ],
+   [
+    "hearts",
+    "heart"
+   ],
+   [
+    "deeds",
+    "deed",
+    "actions"
+   ]
+  ],
+  "teach": [
+   {
+    "icon": "❤️",
+    "title": "Allah judges the heart",
+    "full": "This Hadith mentions the principle on the basis of which Allah judges a person. Allah is not interested in a person's wealth, status etc. but what is in his heart and is reflected through his actions."
+   },
+   {
+    "icon": "🤲",
+    "title": "The most honoured is the most pious",
+    "full": "This means that no virtue will be accepted without sincerity. Worldly possessions, power and wealth, or high social status will never impress Allah as it is stated in the Holy Quran: \"Verily the most honoured in the sight of Allah is he who is the most pious of you.\""
+   },
+   {
+    "icon": "🪞",
+    "title": "Conduct, not appearances",
+    "full": "A true Muslim is, therefore, known by his pure conduct and not by outward appearances and this is the criterion of true faith."
+   }
+  ],
+  "act": [
+   {
+    "icon": "🎁",
+    "title": "Give charity sincerely, not for show",
+    "full": "Muslims must be true to Islam. They should be interested in good conduct and not in possessions e.g. a Muslim should not give charity for show but sincerely for the sake of Allah — which will not only bring him closer to Allah but will also promote humility and purity in society."
+   },
+   {
+    "icon": "🏛️",
+    "title": "Honest politicians, not vote-seekers",
+    "full": "Similarly politicians should work honestly for the welfare of the country and not just to impress people to give them votes."
+   },
+   {
+    "icon": "🚫",
+    "title": "An end to hypocrisy",
+    "full": "Therefore, by acting upon this Hadith hypocrisy will be eradicated."
+   }
+  ],
+  "recall": [
+   {
+    "side": "t",
+    "text": "The most honoured in the sight of Allah is he who is the most {pious}.",
+    "gap": "pious",
+    "answers": [
+     "pious"
+    ]
+   },
+   {
+    "side": "t",
+    "text": "A true Muslim is known by his pure {conduct}.",
+    "gap": "conduct",
+    "answers": [
+     "conduct"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "A Muslim should not give charity for {show}.",
+    "gap": "show",
+    "answers": [
+     "show"
+    ]
+   },
+   {
+    "side": "a",
+    "text": "By acting upon this Hadith {hypocrisy} will be eradicated.",
+    "gap": "hypocrisy",
+    "answers": [
+     "hypocrisy"
+    ]
+   }
+  ]
+ }
+]

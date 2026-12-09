@@ -31,6 +31,7 @@ const VIEW_TITLES = {
   uploads: "Upload Notes",
   content: "Manage Content",
   syllabus: "Syllabus Confidence",
+  hadith: "Hadith of the Week",
   assignments: "Assignments",
   "weekly-test": "Weekly Test",
   scripts: "Examiner Scripts",
