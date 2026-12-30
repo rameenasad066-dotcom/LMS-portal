@@ -1,0 +1,8 @@
+{
+  "mj27": [
+    { "course": "islamiyat",  "paper": 1, "topic": "",          "start": "2027-04-26T10:00", "minutes": 90 },
+    { "course": "pakstudies", "paper": 1, "topic": "History",   "start": "2027-04-30T14:00", "minutes": 90 },
+    { "course": "pakstudies", "paper": 2, "topic": "Geography", "start": "2027-05-03T14:00", "minutes": 90 },
+    { "course": "islamiyat",  "paper": 2, "topic": "",          "start": "2027-05-05T10:00", "minutes": 90 }
+  ]
+}

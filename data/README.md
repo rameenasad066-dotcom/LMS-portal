@@ -3,11 +3,12 @@
 Everything in this folder is plain text you can edit with Notepad or VS Code.
 After saving a file, just **refresh the portal in the browser** — changes appear immediately.
 
-There's one file you'll edit:
+There are two files you'll edit:
 
 | File | What it controls |
 |---|---|
 | `owl-facts.json` | The study facts the owl says when clicked, **and** the dashboard's fact-of-the-day banner |
+| `exams.json` | The Cambridge exam dates behind the dashboard's exam countdown |
 
 > The weekly test is no longer a file you edit — post it from the Teacher Portal's
 > **Weekly Test** page instead (title, PDF upload, and the time uploads close). See CLAUDE.md
@@ -51,6 +52,22 @@ Each fact is one line:
 
 If this file ever has a typo and can't load, the owl quietly falls back to a few built-in facts
 and the dashboard banner just doesn't show — neither will break the page.
+
+---
+
+## exams.json — the exam countdown
+
+One line per paper, grouped by class (`mj27` is May/June 2027, `on26` is October/November 2026):
+
+```json
+{ "course": "pakstudies", "paper": 1, "topic": "History", "start": "2027-04-30T14:00", "minutes": 90 }
+```
+
+- `course` — `pakstudies` or `islamiyat`. Students only see the courses they take.
+- `start` — the date, then `T`, then the **Pakistan time** on a 24-hour clock: `10:00` for an AM
+  paper, `14:00` for a PM paper.
+- `topic` — shown in brackets after the paper number; leave it as `""` for none.
+- A class with no dates here simply doesn't see a countdown.
 
 ---
 

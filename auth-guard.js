@@ -37,6 +37,7 @@ import { initLetters } from "./student-letter.js";
 import { initReview } from "./student-review.js";
 import { initDashboard } from "./student-dashboard.js";
 import { initHadith } from "./student-hadith.js";
+import { initExams } from "./student-exams.js";
 import { verifySession, startSessionWatch, clearLocalToken, cacheProfile } from "./session-guard.js";
 
 const REVEAL_CAP_MS = 4000;
@@ -100,6 +101,7 @@ function loadEverything() {
     safely("scoreboard", renderStudentScoreboard),
     safely("grades", renderStudentGrades),
     safely("dashboard", initDashboard),
+    safely("exam countdown", initExams),
     safely("hadith of the week", initHadith),
     safely("ai practice", initPractice),
     safely("examiner scripts", initExaminerScripts),
