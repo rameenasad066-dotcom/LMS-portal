@@ -2867,35 +2867,32 @@ body[data-view="dashboard"] .page-head { display: none; }
 }
 
 /* ==========================================================================
-   Exam countdown (student dashboard, #dbExams) — one card per course, digits
-   roll like a clock (student-exams.js moves --v)
+   CAIE countdown (student dashboard, #dbExams) — digits roll like a clock
+   (student-exams.js moves --v) — and the timetable page (.tt-*)
    ========================================================================== */
-.ex-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
-  gap: 16px;
-  margin-bottom: 20px;
-}
 .ex-card {
-  min-width: 0;
-  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 34px;
+  margin-bottom: 20px;
+  padding: 22px 24px;
   border-radius: 16px;
   background: var(--surface);
   border: 1px solid var(--gray-light);
   box-shadow: var(--shadow-card);
 }
-.ex-card.pakstudies { --ex-fill: var(--red); --ex-ink: var(--ink-red); }
-.ex-card.islamiyat { --ex-fill: var(--green-deep); --ex-ink: var(--ink-green); }
-.ex-card h3 { font-size: 16.5px; line-height: 1.3; }
-.ex-card p { font-size: 14px; color: var(--gray); }
-.ex-card p.ex-msg { margin-top: 10px; font: 700 18px/1.35 'Poppins', sans-serif; color: var(--ex-ink); }
-.ex-boxes { display: flex; gap: 9px; margin: 14px 0 10px; }
+.ex-text h2 { font-size: 20px; line-height: 1.3; text-wrap: balance; }
+.ex-text p { margin-top: 4px; font-size: 14.5px; color: var(--gray); }
+.ex-text p strong { color: var(--ink); }
+.ex-text .btn { margin-top: 14px; min-height: 44px; }
+.ex-clock { flex: none; }
+.ex-boxes { display: flex; gap: 9px; margin-bottom: 10px; }
 .ex-box {
-  flex: 1;
-  min-width: 0;
+  width: 88px;
   padding: 12px 2px 10px;
   border-radius: 14px;
-  background: var(--ex-fill);
+  background: var(--red);
   color: #fff;
   text-align: center;
 }
@@ -2920,13 +2917,88 @@ body[data-view="dashboard"] .page-head { display: none; }
   font-size: 14px;
   color: var(--gray);
 }
-.ex-tail .ex-roll { font-size: 17px; color: var(--ex-ink); }
+.ex-tail .ex-roll { font-size: 17px; color: var(--ink-red); }
 
+.tt-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: -10px;
+  color: var(--ink-red);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tt-top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; margin-bottom: 20px; }
+.tt-top > p { font-size: 14.5px; color: var(--gray); }
+.tt-picks { display: flex; flex-wrap: wrap; gap: 10px 18px; }
+.tt-pick > span { display: block; margin-bottom: 4px; font-size: 13px; color: var(--gray); }
+.tt-seg { display: flex; overflow: hidden; border: 1px solid var(--gray-light); border-radius: 10px; background: var(--surface); }
+.tt-seg button {
+  flex: 1;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 600 14px 'Inter', sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.tt-seg button + button { border-left: 1px solid var(--gray-light); }
+.tt-seg button[aria-pressed="true"] { background: var(--red-blush); color: var(--ink-red); }
+.tt-seg button:focus-visible { outline: 3px solid var(--red); outline-offset: -3px; }
+
+.tt-row, .tt-note { --tt-bg: #E7F0FA; --tt-line: #BCD3EC; --tt-ink: #1B5292; }
+:root[data-theme="dark"] :is(.tt-row, .tt-note) { --tt-bg: var(--info-bg); --tt-line: var(--info-border); --tt-ink: var(--info); }
+.tt-row.pakstudies { --tt-bg: var(--red-blush); --tt-ink: var(--ink-red); }
+.tt-row.islamiyat { --tt-bg: var(--green-light); --tt-ink: var(--ink-green); }
+.tt-note { margin-bottom: 18px; padding: 12px 16px; border: 1px solid var(--tt-line); border-radius: 12px; background: var(--tt-bg); font-size: 14.5px; }
+
+.tt-week { margin: 22px 0 10px; font-size: 16px; }
+.tt-list { display: flex; flex-direction: column; gap: 8px; list-style: none; }
+.tt-row {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 11px 18px 11px 11px;
+  border: 1px solid var(--gray-light);
+  border-radius: 14px;
+  background: var(--surface);
+}
+.tt-date { padding: 7px 0; border-radius: 10px; background: var(--tt-bg); color: var(--tt-ink); text-align: center; font-size: 13px; font-weight: 600; line-height: 1.25; }
+.tt-date b { display: block; font: 800 25px/1.1 'Poppins', sans-serif; }
+.tt-name h3 { font-size: 16.5px; line-height: 1.35; }
+.tt-name p { font-size: 13.5px; color: var(--gray); }
+.tt-tag { display: inline-block; margin-left: 9px; padding: 1px 8px; border-radius: 6px; background: var(--surface-2); color: var(--gray); font: 600 12px/1.6 'Inter', sans-serif; vertical-align: 2px; }
+.tt-tag.now { background: var(--red); color: #fff; }
+.tt-time { text-align: right; font-size: 15px; font-weight: 700; }
+.tt-time small { display: block; margin-top: 2px; font-size: 13.5px; font-weight: 500; color: var(--gray); }
+.tt-ampm { display: inline-block; padding: 1px 8px; border-radius: 6px; background: var(--surface-2); font-size: 12.5px; }
+.tt-row.done .tt-date { background: var(--surface-2); color: var(--gray); }
+.tt-row.done :is(h3, .tt-time) { color: var(--gray); }
+.tt-gap { padding: 2px 14px; font-size: 13.5px; color: var(--gray); }
+.tt-foot { margin-top: 18px; font-size: 13.5px; color: var(--gray); }
+
+@media (max-width: 900px) {
+  .ex-card { flex-direction: column; align-items: stretch; }
+  .ex-text { display: contents; }
+  .ex-text p { margin-top: -12px; }
+  .ex-text .btn { order: 2; margin-top: 0; }
+  .ex-clock { order: 1; }
+  .ex-box { flex: 1; width: auto; min-width: 0; }
+}
 @media (max-width: 640px) {
-  .ex-grid { gap: 12px; }
-  .ex-card { padding: 14px; }
+  .ex-card { padding: 18px 14px; }
   .ex-boxes { gap: 6px; }
   .ex-box .ex-roll { font-size: 31px; }
+  .tt-picks, .tt-pick { width: 100%; }
+  .tt-seg button { padding: 0 8px; }
+  .tt-row { grid-template-columns: 60px minmax(0, 1fr); gap: 4px 12px; padding: 10px; }
+  .tt-date { grid-row: 1 / 3; align-self: start; }
+  .tt-time { grid-column: 2; text-align: left; font-size: 14.5px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .ex-roll span { transition: none; }

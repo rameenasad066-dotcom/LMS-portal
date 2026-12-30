@@ -8,7 +8,7 @@ There are two files you'll edit:
 | File | What it controls |
 |---|---|
 | `owl-facts.json` | The study facts the owl says when clicked, **and** the dashboard's fact-of-the-day banner |
-| `exams.json` | The Cambridge exam dates behind the dashboard's exam countdown |
+| `exams.json` | The CAIE dates behind the dashboard countdown and the timetable page |
 
 > The weekly test is no longer a file you edit — post it from the Teacher Portal's
 > **Weekly Test** page instead (title, PDF upload, and the time uploads close). See CLAUDE.md
@@ -55,19 +55,20 @@ and the dashboard banner just doesn't show — neither will break the page.
 
 ---
 
-## exams.json — the exam countdown
+## exams.json — the CAIE countdown and timetable page
 
-One line per paper, grouped by class (`mj27` is May/June 2027, `on26` is October/November 2026):
+One line per paper, grouped by class (`mj27` is May/June 2027):
 
 ```json
-{ "course": "pakstudies", "paper": 1, "topic": "History", "start": "2027-04-30T14:00", "minutes": 90 }
+{ "subject": "pakstudies", "title": "History", "detail": "Pakistan Studies Paper 1", "start": "2027-04-30T14:00", "minutes": 90, "olevel": "2059/01", "igcse": "0448/01" }
 ```
 
-- `course` — `pakstudies` or `islamiyat`. Students only see the courses they take.
 - `start` — the date, then `T`, then the **Pakistan time** on a 24-hour clock: `10:00` for an AM
   paper, `14:00` for a PM paper.
-- `topic` — shown in brackets after the paper number; leave it as `""` for none.
-- A class with no dates here simply doesn't see a countdown.
+- `minutes` — how long the paper is.
+- `olevel` / `igcse` — the paper codes. A paper only shows under O Level or IGCSE if it has that code.
+- `urdu` — only on O Level Urdu papers: `first` or `second` language.
+- The dashboard counts down to the earliest paper. A class with nothing here sees no countdown.
 
 ---
 

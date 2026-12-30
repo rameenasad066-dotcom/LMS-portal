@@ -1,13 +1,18 @@
-/* Exam countdown on the student dashboard (#dbExams): one card per course the
-   student takes, counting down to that course's next Cambridge paper. Dates
-   live in data/exams.json, per cohort, written in Pakistan time.
+/* CAIE countdown on the student dashboard (#dbExams) and the full timetable
+   page it links to (#timetable). Dates live in data/exams.json, per cohort,
+   written in Pakistan time.
 
-   Shows the four largest units that still matter (months, weeks, days, hours;
-   minutes join in once the months run out) with the rest ticking underneath.
-   Paper 1 ends -> counts to Paper 2 -> "All papers done", which clears a week
-   later. Runs on the server's clock, so a wrong phone clock can't skew it. */
+   The countdown is one for the whole class, to the session's first paper
+   (her choice: every student gets the same start date, whichever courses they
+   take here). Once that paper starts it moves to the student's next paper,
+   then to "All papers done", which clears a week later. Runs on the server's
+   clock, so a wrong phone clock can't skew it.
 
-import { supabase, COURSES, coursesForSubjects } from "./supabase-config.js";
+   O Level / IGCSE and First / Second Language Urdu decide which papers and
+   codes are listed. The portal doesn't store either about a student, so they
+   pick it on the page and it's remembered on that device (data.js). */
+
+import { supabase } from "./supabase-config.js";
 
 const MIN = 60 * 1000;
 const HOUR = 60 * MIN;
@@ -17,6 +22,7 @@ const KEEP_DONE_MS = 7 * DAY;
 
 const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
+let timetable = null;
 let papers = [];
 let clockOffsetMs = 0;
 let lastHTML = null;
@@ -62,29 +68,40 @@ const digit = (unit, place) =>
   `<span data-unit="${unit}" data-place="${place}">${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((d) => `<i>${d}</i>`).join("")}</span>`;
 const roll = (unit) => `<span class="ex-roll" aria-hidden="true">${digit(unit, 0)}${digit(unit, 1)}</span>`;
 
-function cardHTML(course, t) {
-  const mine = papers.filter((p) => p.course === course.id);
+// A paper is listed for a level when it has a code there, and for one Urdu
+// only when it names that Urdu.
+function myPapers() {
+  const { level, urdu } = getExamChoice();
+  return papers.filter((p) => p[level] && (level === "igcse" || !p.urdu || p.urdu === urdu));
+}
+
+const seeAll = '<a class="btn btn-primary" href="#timetable">See the complete timetable</a>';
+const dateLabel = (ms) => label(ms, { weekday: "long", day: "numeric", month: "long" });
+
+function cardHTML(t) {
+  const mine = myPapers();
   if (!mine.length) return "";
   const next = mine.find((p) => p.end > t);
   if (!next) {
     if (t > mine[mine.length - 1].end + KEEP_DONE_MS) return "";
-    return `<div class="ex-card ${course.id}"><h3>${esc(course.name)}</h3><p class="ex-msg">All papers done. Well done!</p></div>`;
+    return `<div class="ex-card"><div class="ex-text"><h2>All papers done. Well done!</h2>${seeAll}</div></div>`;
   }
-
-  const title = `${course.name} Paper ${next.paper}${next.topic ? ` (${next.topic})` : ""}`;
-  const today = dayKey(next.start) === dayKey(t);
-  const when = `${today ? "Today" : label(next.start, { weekday: "long", day: "numeric", month: "long" })}, ${timeLabel(next.start)}`;
-  const head = `<h3>${esc(title)}</h3><p>${esc(when)}</p>`;
   if (next.start <= t) {
-    return `<div class="ex-card ${course.id}">${head}<p class="ex-msg">Your paper is on now. Good luck!</p></div>`;
+    return `<div class="ex-card"><div class="ex-text"><h2>${esc(next.title)} is on now</h2><p>Good luck!</p>${seeAll}</div></div>`;
   }
 
+  const first = next === mine[0];
+  const heading = first ? "Countdown until your first CAIE" : "Countdown until your next CAIE";
+  const today = dayKey(next.start) === dayKey(t);
+  const line = first
+    ? `Your CAIEs start ${today ? `<strong>today at ${timeLabel(next.start)}</strong>` : `on <strong>${dateLabel(next.start)}</strong>`}`
+    : `<strong>${esc(next.title)}</strong>, ${today ? "today" : dateLabel(next.start)} at ${timeLabel(next.start)}`;
   const { big, small } = split(t, next.start);
   const spoken = big.filter(([u]) => u !== "minute").map(([u, n]) => `${n} ${plural(u, n)}`).join(", ") || "Less than an hour";
   return `
-    <div class="ex-card ${course.id}" data-start="${next.start}">
-      ${head}
-      <div role="timer" aria-label="${spoken} left">
+    <div class="ex-card" data-start="${next.start}">
+      <div class="ex-text"><h2>${heading}</h2><p>${line}</p>${seeAll}</div>
+      <div class="ex-clock" role="timer" aria-label="${spoken} left">
         <div class="ex-boxes" aria-hidden="true">${big.map(([u, n]) => `<div class="ex-box">${roll(u)}<small>${plural(u, n)}</small></div>`).join("")}</div>
         <div class="ex-tail" aria-hidden="true">${small.map(([u, n]) => `${roll(u)} ${u === "second" ? "seconds" : plural(u, n)}`).join(" ")}</div>
       </div>
@@ -97,8 +114,7 @@ function draw() {
   const el = document.getElementById("dbExams");
   if (!el) return;
   const t = now();
-  const mine = coursesForSubjects(STUDENT.subjects);
-  const html = COURSES.filter((c) => mine.includes(c.id)).map((c) => cardHTML(c, t)).join("");
+  const html = cardHTML(t);
   if (html !== lastHTML) {
     el.innerHTML = html;
     el.hidden = !html;
@@ -124,6 +140,79 @@ function tick() {
   draw();
 }
 
+/* ---------- Timetable page ---------- */
+
+const duration = (m) => {
+  const h = Math.floor(m / 60);
+  return [h && `${h} ${plural("hour", h)}`, m % 60 && `${m % 60} minutes`].filter(Boolean).join(" ");
+};
+const mondayOf = (ms) => dayKey(ms) - ((dayKey(ms) + 3) % 7);
+
+function pickerHTML(key, title, options, current) {
+  return `
+    <div class="tt-pick" role="group" aria-label="${title}">
+      <span aria-hidden="true">${title}</span>
+      <div class="tt-seg">${options.map(([v, name]) => `<button type="button" data-tt-${key}="${v}" aria-pressed="${v === current}">${name}</button>`).join("")}</div>
+    </div>`;
+}
+
+function rowHTML(p, level, t, isNext) {
+  const status = p.end <= t ? '<span class="tt-tag">Done</span>'
+    : p.start <= t ? '<span class="tt-tag now">On now</span>'
+    : isNext ? '<span class="tt-tag now">Next</span>' : "";
+  const from = timeLabel(p.start);
+  return `
+    <li class="tt-row ${esc(p.subject)}${p.end <= t ? " done" : ""}">
+      <div class="tt-date">${label(p.start, { weekday: "short" })}<b>${label(p.start, { day: "numeric" })}</b>${label(p.start, { month: "short" })}</div>
+      <div class="tt-name"><h3>${esc(p.title)}${status}</h3><p>${esc([p.detail, p[level]].filter(Boolean).join(", "))}</p></div>
+      <div class="tt-time"><span class="tt-ampm">${from.slice(-2).toUpperCase()}</span> ${from} to ${timeLabel(p.end)}<small>${duration(p.minutes)}</small></div>
+    </li>`;
+}
+
+function renderTimetable() {
+  const el = document.getElementById("timetableArea");
+  if (!el) return;
+  if (!timetable) {
+    el.innerHTML = '<p class="empty-note">There is no exam timetable for your cohort yet.</p>';
+    return;
+  }
+  const { level, urdu } = getExamChoice();
+  const t = now();
+  const mine = myPapers();
+  const next = mine.find((p) => p.end > t);
+
+  const weeks = [];
+  mine.forEach((p, i) => {
+    const monday = mondayOf(p.start);
+    if (weeks.at(-1)?.monday !== monday) weeks.push({ monday, rows: [] });
+    const gap = i ? dayKey(p.start) - dayKey(mine[i - 1].start) - 1 : 0;
+    const gapHTML = gap > 0 ? `<li class="tt-gap">${gap}-day gap before ${esc(p.title)}</li>` : "";
+    weeks.at(-1).rows.push(gapHTML + rowHTML(p, level, t, p === next && p !== mine[0]));
+  });
+
+  el.innerHTML = `
+    <div class="tt-top">
+      <p>${esc(timetable.session)}. All times are Pakistan time.</p>
+      <div class="tt-picks">
+        ${pickerHTML("level", "My exams are", [["olevel", "O Level"], ["igcse", "IGCSE"]], level)}
+        ${level === "olevel" ? pickerHTML("urdu", "My Urdu is", [["first", "First Language"], ["second", "Second Language"]], urdu) : ""}
+      </div>
+    </div>
+    ${level === "igcse" && timetable.igcseNote ? `<p class="tt-note">${esc(timetable.igcseNote)}</p>` : ""}
+    ${weeks.map((w) => `<h2 class="tt-week">Week of ${label(w.monday * DAY - PKT, { day: "numeric", month: "long" })}</h2><ul class="tt-list">${w.rows.join("")}</ul>`).join("")}
+    <p class="tt-foot">Always check the date and time on your own statement of entry too.</p>`;
+}
+
+document.addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-tt-level], [data-tt-urdu]");
+  if (!btn) return;
+  const attr = btn.dataset.ttLevel ? "level" : "urdu";
+  setExamChoice({ ...getExamChoice(), [attr]: btn.dataset.ttLevel || btn.dataset.ttUrdu });
+  renderTimetable();
+  draw();
+  document.querySelector(`#timetableArea [data-tt-${attr}][aria-pressed="true"]`)?.focus();
+});
+
 export async function initExams() {
   const [res, clock] = await Promise.all([
     fetch("data/exams.json"),
@@ -132,7 +221,8 @@ export async function initExams() {
   if (!res.ok) throw new Error(`exams.json: ${res.status}`);
   if (clock.data) clockOffsetMs = new Date(clock.data).getTime() - Date.now();
   const all = await res.json();
-  papers = (all[STUDENT.cohortId] || [])
+  timetable = all[STUDENT.cohortId] || null;
+  papers = (timetable?.papers || [])
     .map((p) => {
       const start = Date.parse(`${p.start}:00+05:00`);
       return { ...p, start, end: start + p.minutes * MIN };
@@ -140,8 +230,15 @@ export async function initExams() {
     .sort((a, b) => a.start - b.start);
   stop();
   draw();
+  renderTimetable();
   if (lastHTML) timer = setInterval(tick, 1000);
 }
 
-window.addEventListener("hashchange", () => { if (timer) tick(); });
+window.addEventListener("hashchange", () => {
+  if (timer) tick();
+  if (location.hash === "#timetable") {
+    renderTimetable();
+    window.scrollTo(0, 0);
+  }
+});
 document.addEventListener("visibilitychange", () => { if (timer) tick(); });

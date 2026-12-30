@@ -136,6 +136,10 @@ function isDownloaded(id)       { return !!_state['dl_' + id]; }
 function setDownloadQuality(val) { _state.downloadQuality = val; _save(); }
 function getDownloadQuality()    { return _state.downloadQuality || 'Auto (recommended)'; }
 
+// Which papers the CAIE timetable lists: level 'olevel' | 'igcse', urdu 'first' | 'second'.
+function setExamChoice(choice) { _state.examChoice = choice; _save(); }
+function getExamChoice()       { return { level: 'olevel', urdu: 'first', ..._state.examChoice }; }
+
 function isWatched(id) { return WATCHED_LECTURE_IDS.has(id); }
 
 /* ==========================================================================

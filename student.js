@@ -30,6 +30,7 @@ const VIEW_TITLES = {
   grades:     'My Grades',
   scoreboard: 'Scoreboard',
   review:     'Review',
+  timetable:  'CAIE Timetable',
   settings:   'Settings',
 };
 

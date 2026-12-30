@@ -1,8 +1,20 @@
 {
-  "mj27": [
-    { "course": "islamiyat",  "paper": 1, "topic": "",          "start": "2027-04-26T10:00", "minutes": 90 },
-    { "course": "pakstudies", "paper": 1, "topic": "History",   "start": "2027-04-30T14:00", "minutes": 90 },
-    { "course": "pakstudies", "paper": 2, "topic": "Geography", "start": "2027-05-03T14:00", "minutes": 90 },
-    { "course": "islamiyat",  "paper": 2, "topic": "",          "start": "2027-05-05T10:00", "minutes": 90 }
-  ]
+  "mj27": {
+    "session": "May/June 2027",
+    "papers": [
+      { "subject": "islamiyat", "title": "Islamiyat Paper 1", "detail": "", "start": "2027-04-26T10:00", "minutes": 90, "olevel": "2058/12", "igcse": "0493/12" },
+      { "subject": "pakstudies", "title": "History", "detail": "Pakistan Studies Paper 1", "start": "2027-04-30T14:00", "minutes": 90, "olevel": "2059/01", "igcse": "0448/01" },
+      { "subject": "pakstudies", "title": "Geography", "detail": "Pakistan Studies Paper 2", "start": "2027-05-03T14:00", "minutes": 90, "olevel": "2059/02", "igcse": "0448/02" },
+      { "subject": "islamiyat", "title": "Islamiyat Paper 2", "detail": "", "start": "2027-05-05T10:00", "minutes": 90, "olevel": "2058/22", "igcse": "0493/22" },
+
+      { "subject": "urdu", "urdu": "first", "title": "Urdu Paper 1", "detail": "First Language Urdu", "start": "2027-04-27T14:00", "minutes": 90, "olevel": "3247/01" },
+      { "subject": "urdu", "urdu": "first", "title": "Urdu Paper 2", "detail": "First Language Urdu", "start": "2027-05-04T14:00", "minutes": 120, "olevel": "3247/02" },
+      { "subject": "urdu", "urdu": "second", "title": "Urdu Paper 1", "detail": "Second Language Urdu", "start": "2027-04-27T14:00", "minutes": 105, "olevel": "3248/01" },
+      { "subject": "urdu", "urdu": "second", "title": "Urdu Paper 2", "detail": "Second Language Urdu", "start": "2027-05-04T14:00", "minutes": 90, "olevel": "3248/02" },
+
+      { "subject": "urdu", "title": "Urdu Listening", "detail": "Urdu as a Second Language", "start": "2027-05-04T14:00", "minutes": 45, "igcse": "0539/02" },
+      { "subject": "urdu", "title": "Urdu Paper 1", "detail": "Urdu as a Second Language", "start": "2027-05-13T14:00", "minutes": 120, "igcse": "0539/01" }
+    ],
+    "igcseNote": "Urdu Speaking (0539/05) happens between 1 March and 30 April. Your school gives you the exact date."
+  }
 }
